@@ -1,4 +1,3 @@
-# GETTING STARTED: 
 1. Craft an Engineering Table. This will be the basis for your revolution. With this you can craft and disassemble all cyberware. 
 2. Find a Netherite Quantum Processor. You can get this from Nether Fortresses, Bastions, and even Ominous Vaults. This will allow you to build the Robosurgeon, a thinking machine capable of installing cybernetic implants into your body. Open the GUI to configure your cybernetic build. 
 3. Craft a Surgery Chamber. Put the Robosurgeon on top of it and you'll be able to install cyberware by walking in and closing the door behind you. 
