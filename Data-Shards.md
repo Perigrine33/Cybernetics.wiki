@@ -1,4 +1,3 @@
-# DATA SHARDS: 
 Data Shards are chipware that can be slotted into the Chipware Slots implant from the Player Inventory. While installed, these shards grant unique ability modifiers. 
 
 ***
