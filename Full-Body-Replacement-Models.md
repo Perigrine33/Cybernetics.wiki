@@ -1,6 +1,13 @@
 Full Body Replacement Models are activated by installing specific sets of cyberware. These can be customized further by dyeing Metal Plating and Cybereyes to change the color scheme. You can also still add cyberware on top of these sets. 
 
-There are 7 Full Body Replacement Models to choose from, each with their own focuses. 
+There are 8 Full Body Replacement Models to choose from, each with their own focuses. 
+
+***
+
+* The Gemini Model - This model focuses on basic human improvement. Want to BE a full body conversion without LOOKING like a full body conversion? This is the model for you. 
+> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465071866778747123/Screenshot_2026-01-25_145023.png?ex=6977c600&is=69767480&hm=cfc776cf0d056fffdbbcbf5e60ff86ff8357d06f5e1799f58f86be6fc3fb8de5&=&format=webp&quality=lossless&width=530&height=823)
+![alt](https://media.discordapp.net/attachments/1462739422809296896/1465071809052541102/Screenshot_2026-01-25_145206.png?ex=6977c5f2&is=69767472&hm=c894d784e84ebde6f7c8f363dcb0fda8dc9b065559f60240d29094472158d644&=&format=webp&quality=lossless&width=831&height=291)
+
 * The Dragoon Model - This model focuses on combat. With it's imposing size, and tanky build, it is a terrifying addition to any battlefield. 
 > ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065848652955888/Screenshot_2026-01-25_142600.png?ex=6977c065&is=69766ee5&hm=e451730f4c128bfbbd01b5dfe136340782c13d299d87357961ca49e8a9c4fa34&=&format=webp&quality=lossless&width=488&height=693)
 ![alt](https://media.discordapp.net/attachments/1462739422809296896/1464093346308817160/Screenshot_2026-01-22_220252.png?ex=6977826f&is=697630ef&hm=41b792ab187cf28ca9a928549ca11183e55fdd48e64f909d5fe1aa05ed83c691&=&format=webp&quality=lossless&width=830&height=290)
