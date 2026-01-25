@@ -1,5 +1,5 @@
 # CYBERWARE: 
-If you hadn't already figured it out, cyberware is the basis of this mod. With it, you can upgrade your fleshy body in various ways, granting you new skills, abilities, strengths, and weaknesses. Some cyberware synergizes well with others, and some completely negate others. Please chrome responsibly. 
+If you hadn't already figured it out, cyberware is the basis of this mod. With it, you can upgrade your fleshy body in various ways, granting you new skills, abilities, strengths, and weaknesses. Some cyberware synergizes well with others, and some completely negate others. Chrome responsibly. 
 
 ***
 
@@ -98,3 +98,22 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 ### MUSCLE UPGRADES
 * Synthetic Muscle — Grants extra speed and strength
 * Wired Reflexes — Turns the user to face attackers
+
+***
+
+# WETWARE:
+Wetware is the biological equivalent to Cyberware, granting new abilities, but without the power requirements. The tradeoff for power requirements is a larger humanity decrease. 
+
+***
+
+* Polar Bear Fat — Insulates the user against the cold (COLD SWEAT COMPAT)
+* Igniphorus Gland — Allows the user to shoot Dragon Fireballs
+* Fish Gills — Allows the user to breathe underwater
+* Guardian Eye — Allows the user to shoot Guardian Lasers
+* Polar Bear Fur — Negates the freezing status effect
+* Ravager Tendons — Provides strength and durability to the user
+* Sculk Lungs — Allows the user to emit a sonic shriek attack
+* Tactical Ink Sac — User inflicts blindness on attackers
+* Aerostatic Gryobladder — User gains some flight abilities
+* Grassfed Stomach — User gains the ability to eat grass and wheat
+* Spider’s Spinneret - Allows the user to ensnare prey with webbing 
