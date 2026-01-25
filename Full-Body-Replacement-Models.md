@@ -1,0 +1,30 @@
+Full Body Replacement Models are activated by installing specific sets of cyberware. These can be customized further by dyeing Metal Plating and Cybereyes to change the color scheme. You can also still add cyberware on top of these sets. 
+
+There are 7 Full Body Replacement Models to choose from, each with their own focuses. 
+* The Dragoon Model - This model focuses on combat. With it's imposing size, and tanky build, it is a terrifying addition to any battlefield. 
+> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065848652955888/Screenshot_2026-01-25_142600.png?ex=6977c065&is=69766ee5&hm=e451730f4c128bfbbd01b5dfe136340782c13d299d87357961ca49e8a9c4fa34&=&format=webp&quality=lossless&width=488&height=693)
+![alt](https://media.discordapp.net/attachments/1462739422809296896/1464093346308817160/Screenshot_2026-01-22_220252.png?ex=6977826f&is=697630ef&hm=41b792ab187cf28ca9a928549ca11183e55fdd48e64f909d5fe1aa05ed83c691&=&format=webp&quality=lossless&width=830&height=290)
+
+* The Eclipse Model - This model focuses on speed and stealth. Silent and fast, a great combo for sneak attacks. 
+> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065849630101827/Screenshot_2026-01-25_142740.png?ex=6977c066&is=69766ee6&hm=6cb0b25a1e91ed563a27de83e05d643104af6b79fd15f309f733ee4133f99fee&=&format=webp&quality=lossless&width=521&height=691)
+![alt](https://media.discordapp.net/attachments/1462739422809296896/1464100387769552997/Screenshot_2026-01-22_223145.png?ex=697788fe&is=6976377e&hm=9561e252ae93d5728f674e134070329d0f57e08807f28cfc26352d4b5ea77ee2&=&format=webp&quality=lossless&width=824&height=296)
+
+* The Spyder Model - This model focuses on stealth and mobility. Ninjas need the best of the best. This is that. 
+> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065850649448488/Screenshot_2026-01-25_142754.png?ex=6977c066&is=69766ee6&hm=2303a0a86f7b7659cf774c2a9ec48c4ce8431ebc186db86a9b10f12c167b77de&=&format=webp&quality=lossless&width=458&height=693)
+![alt](https://media.discordapp.net/attachments/1462739422809296896/1464103331612987534/Screenshot_2026-01-22_223249.png?ex=69778bbb&is=69763a3b&hm=0e51206afb3cdba185497a48dc069a96b67ef105fdc424741574fe60581763e2&=&format=webp&quality=lossless&width=826&height=306)
+
+* The Dymond Model - This model focuses on mining. Mining trips have never been easier, or more fun! 
+> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065849244221460/Screenshot_2026-01-25_142733.png?ex=6977c066&is=69766ee6&hm=43e5ba48d282aa5929bb9ad45b2a5cedc0aaa33f74f1c03220ad2de4c68ffb48&=&format=webp&quality=lossless&width=456&height=691)
+![alt](https://media.discordapp.net/attachments/1462739422809296896/1464105973743484958/Screenshot_2026-01-22_224855.png?ex=69778e31&is=69763cb1&hm=f8a47a7283dea2bd33621829c73bf749819068673fde638be94fbbba7d00a5cd&=&format=webp&quality=lossless&width=833&height=300)
+
+* The Aquarius Model - This model focuses on staying underwater. Ever wanted to be a sea creature? Now you can! 
+> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065848938172528/Screenshot_2026-01-25_142726.png?ex=6977c065&is=69766ee5&hm=e420e5e4c116016c83431d9dfa2493c0fdb1a7d44f64d8e585d7ccd10f4ed4e1&=&format=webp&quality=lossless&width=471&height=693)
+![alt](https://media.discordapp.net/attachments/1462739422809296896/1465070384532688957/Screenshot_2026-01-25_144628.png?ex=6977c49f&is=6976731f&hm=c1aecb30d236fd49c7834bd30970484acbc9935a5aa506fdb23f895aeed97379&=&format=webp&quality=lossless&width=831&height=299)
+
+* The Samson Model - This model focuses on basic strength. Peak human, in your fingertips. 
+> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065850095665174/Screenshot_2026-01-25_142746.png?ex=6977c066&is=69766ee6&hm=04f374b221a64b9838e17d657ab10fb85a636e969624ed939a4de25daefaf7d3&=&format=webp&quality=lossless&width=523&height=693)
+![alt](https://media.discordapp.net/attachments/1462739422809296896/1464098738506301534/Screenshot_2026-01-22_222527.png?ex=69778774&is=697635f4&hm=61b76294d5081f931e32c1b0ff347a43e4359510fc801e66b87da8647973542a&=&format=webp&quality=lossless&width=834&height=298)
+
+* The Wingman Model - This model focuses on elytra flight. Anyone can be a professional pilot with the Wingman Model. 
+> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065848216485961/Screenshot_2026-01-25_142804.png?ex=6977c065&is=69766ee5&hm=eab0946bd8c26da35511e7d2c6d3693ddefe90951c95e20c3f11a4a7bc083f30&=&format=webp&quality=lossless&width=464&height=693)
+![alt](https://media.discordapp.net/attachments/1462739422809296896/1464107091990937828/Screenshot_2026-01-22_225533.png?ex=69778f3c&is=69763dbc&hm=6230ac8f5c44292fef25cf32783f205e0f19ec440d884deddfd53af723977304&=&format=webp&quality=lossless&width=828&height=294)
