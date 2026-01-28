@@ -39,3 +39,7 @@ There are 8 Full Body Replacement Models to choose from, each with their own foc
 * The Copernicus Model - This model focuses on space travel. No need to catch a breath anymore. Just hold it! For three days! (ONLY ACCESSIBLE WITH CREATE: NORTHSTAR REDUX INSTALLED!)
 > ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465949561527861268/Screenshot_2026-01-28_003515.png?ex=697af76b&is=6979a5eb&hm=deb1ae8ebd54043c12f8bb5e12d4389efaac12e7eb41f891801688e1f702d605&=&format=webp&quality=lossless&width=480&height=693)
 ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465949561238323315/Screenshot_2026-01-28_003341.png?ex=697af76b&is=6979a5eb&hm=2992108c08cdd9dcf999b95ce98425a8e31e1f3264974b0582fb88928cd66886&=&format=webp&quality=lossless&width=828&height=286)
+
+* The Genos Model - This model focuses on combat and speed. Need to catch up to your godlike master? Get the Genos model today! 
+> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465963595924897944/Screenshot_2026-01-28_015019.png?ex=697b047d&is=6979b2fd&hm=2084dbd7a2ab30d64efbae7c0b31f104197fe7258b036f78262b460c5e9ab459&=&format=webp&quality=lossless&width=464&height=693)
+![alt](https://media.discordapp.net/attachments/1462739422809296896/1465963596373823498/Screenshot_2026-01-28_015545.png?ex=697b047d&is=6979b2fd&hm=04efa9596ef245c75d89518e87696d10227c2e2896c38ed8e905a9d0d0cef4ce&=&format=webp&quality=lossless&width=823&height=293)
