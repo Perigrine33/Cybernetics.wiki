@@ -33,7 +33,7 @@ There are 8 Full Body Replacement Models to choose from, each with their own foc
 ![alt](https://media.discordapp.net/attachments/1462739422809296896/1464098738506301534/Screenshot_2026-01-22_222527.png?ex=69778774&is=697635f4&hm=61b76294d5081f931e32c1b0ff347a43e4359510fc801e66b87da8647973542a&=&format=webp&quality=lossless&width=834&height=298)
 
 * The Wingman Model - This model focuses on elytra flight. Anyone can be a professional pilot with the Wingman Model. (ONLY ACCESIBLE WITH CAELUS API INSTALLED!)
-> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065848216485961/Screenshot_2026-01-25_142804.png?ex=6977c065&is=69766ee5&hm=eab0946bd8c26da35511e7d2c6d3693ddefe90951c95e20c3f11a4a7bc083f30&=&format=webp&quality=lossless&width=464&height=693)
+> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065848216485961/Screenshot_2026-01-25_142804.png?ex=697a6365&is=697911e5&hm=6865c9095a9851c68e0b23eb11cb8bf632af17502e8c7c3c9282601b76eea124&=&format=webp&quality=lossless&width=464&height=693)
 ![alt](https://media.discordapp.net/attachments/1462739422809296896/1464107091990937828/Screenshot_2026-01-22_225533.png?ex=69778f3c&is=69763dbc&hm=6230ac8f5c44292fef25cf32783f205e0f19ec440d884deddfd53af723977304&=&format=webp&quality=lossless&width=828&height=294)
 
 * The Copernicus Model - This model focuses on space travel. No need to catch a breath anymore. Just hold it! For three days! (ONLY ACCESSIBLE WITH CREATE: NORTHSTAR REDUX INSTALLED!)
