@@ -32,6 +32,10 @@ There are 8 Full Body Replacement Models to choose from, each with their own foc
 > ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065850095665174/Screenshot_2026-01-25_142746.png?ex=6977c066&is=69766ee6&hm=04f374b221a64b9838e17d657ab10fb85a636e969624ed939a4de25daefaf7d3&=&format=webp&quality=lossless&width=523&height=693)
 ![alt](https://media.discordapp.net/attachments/1462739422809296896/1464098738506301534/Screenshot_2026-01-22_222527.png?ex=69778774&is=697635f4&hm=61b76294d5081f931e32c1b0ff347a43e4359510fc801e66b87da8647973542a&=&format=webp&quality=lossless&width=834&height=298)
 
-* The Wingman Model - This model focuses on elytra flight. Anyone can be a professional pilot with the Wingman Model. 
+* The Wingman Model - This model focuses on elytra flight. Anyone can be a professional pilot with the Wingman Model. (ONLY ACCESIBLE WITH CAELUS API INSTALLED!)
 > ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065848216485961/Screenshot_2026-01-25_142804.png?ex=6977c065&is=69766ee5&hm=eab0946bd8c26da35511e7d2c6d3693ddefe90951c95e20c3f11a4a7bc083f30&=&format=webp&quality=lossless&width=464&height=693)
 ![alt](https://media.discordapp.net/attachments/1462739422809296896/1464107091990937828/Screenshot_2026-01-22_225533.png?ex=69778f3c&is=69763dbc&hm=6230ac8f5c44292fef25cf32783f205e0f19ec440d884deddfd53af723977304&=&format=webp&quality=lossless&width=828&height=294)
+
+* The Copernicus Model - This model focuses on space travel. No need to catch a breath anymore. Just hold it! For three days! (ONLY ACCESSIBLE WITH CREATE: NORTHSTAR REDUX INSTALLED!)
+> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465949561527861268/Screenshot_2026-01-28_003515.png?ex=697af76b&is=6979a5eb&hm=deb1ae8ebd54043c12f8bb5e12d4389efaac12e7eb41f891801688e1f702d605&=&format=webp&quality=lossless&width=480&height=693)
+![alt](https://media.discordapp.net/attachments/1462739422809296896/1465949561238323315/Screenshot_2026-01-28_003341.png?ex=697af76b&is=6979a5eb&hm=2992108c08cdd9dcf999b95ce98425a8e31e1f3264974b0582fb88928cd66886&=&format=webp&quality=lossless&width=828&height=286)
