@@ -22,7 +22,7 @@ There are 8 Full Body Replacement Models to choose from, each with their own foc
 
 * The Dymond Model - This model focuses on mining. Mining trips have never been easier, or more fun! 
 > ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065849244221460/Screenshot_2026-01-25_142733.png?ex=6977c066&is=69766ee6&hm=43e5ba48d282aa5929bb9ad45b2a5cedc0aaa33f74f1c03220ad2de4c68ffb48&=&format=webp&quality=lossless&width=456&height=691)
-![alt](https://media.discordapp.net/attachments/1462739422809296896/1464105973743484958/Screenshot_2026-01-22_224855.png?ex=69778e31&is=69763cb1&hm=f8a47a7283dea2bd33621829c73bf749819068673fde638be94fbbba7d00a5cd&=&format=webp&quality=lossless&width=833&height=300)
+![alt](https://media.discordapp.net/attachments/1462739422809296896/1464105973743484958/Screenshot_2026-01-22_224855.png?ex=697ad9f1&is=69798871&hm=746dde1167eb44771f739e80435ee60e20bf049d24f21c9a7d0ee7c46f954107&=&format=webp&quality=lossless&width=833&height=300)
 
 * The Aquarius Model - This model focuses on staying underwater. Ever wanted to be a sea creature? Now you can! 
 > ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065848938172528/Screenshot_2026-01-25_142726.png?ex=6977c065&is=69766ee5&hm=e420e5e4c116016c83431d9dfa2493c0fdb1a7d44f64d8e585d7ccd10f4ed4e1&=&format=webp&quality=lossless&width=471&height=693)
