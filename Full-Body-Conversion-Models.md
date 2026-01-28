@@ -10,10 +10,10 @@ There are 8 Full Body Replacement Models to choose from, each with their own foc
 
 * The Dragoon Model - This model focuses on combat. With it's imposing size, and tanky build, it is a terrifying addition to any battlefield. 
 > ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065848652955888/Screenshot_2026-01-25_142600.png?ex=6977c065&is=69766ee5&hm=e451730f4c128bfbbd01b5dfe136340782c13d299d87357961ca49e8a9c4fa34&=&format=webp&quality=lossless&width=488&height=693)
-![alt](https://media.discordapp.net/attachments/1462739422809296896/1464093346308817160/Screenshot_2026-01-22_220252.png?ex=6977826f&is=697630ef&hm=41b792ab187cf28ca9a928549ca11183e55fdd48e64f909d5fe1aa05ed83c691&=&format=webp&quality=lossless&width=830&height=290)
+![alt](https://media.discordapp.net/attachments/1462739422809296896/1464093346308817160/Screenshot_2026-01-22_220252.png?ex=697ace2f&is=69797caf&hm=212f08ef02d2588b330e48fcaa23357308356845bad80b7156191815fcf1778f&=&format=webp&quality=lossless&width=830&height=290)
 
 * The Eclipse Model - This model focuses on speed and stealth. Silent and fast, a great combo for sneak attacks. 
-> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065849630101827/Screenshot_2026-01-25_142740.png?ex=6977c066&is=69766ee6&hm=6cb0b25a1e91ed563a27de83e05d643104af6b79fd15f309f733ee4133f99fee&=&format=webp&quality=lossless&width=521&height=691)
+> ![alt](https://media.discordapp.net/attachments/1462739422809296896/1465065849630101827/Screenshot_2026-01-25_142740.png?ex=697a6366&is=697911e6&hm=3bb546581f75cf491ee7ef274194755204405d026c8be9321873e5d2f2d38538&=&format=webp&quality=lossless&width=521&height=691)
 ![alt](https://media.discordapp.net/attachments/1462739422809296896/1464100387769552997/Screenshot_2026-01-22_223145.png?ex=697788fe&is=6976377e&hm=9561e252ae93d5728f674e134070329d0f57e08807f28cfc26352d4b5ea77ee2&=&format=webp&quality=lossless&width=824&height=296)
 
 * The Spyder Model - This model focuses on stealth and mobility. Ninjas need the best of the best. This is that. 
