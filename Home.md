@@ -12,3 +12,22 @@ Keep in mind that if you install cyberware without fulfilling the energy require
 
 ### HUMANITY: 
 All cyberware has a humanity consumption value. Your humanity is the stat that defines how much cyberware your body can tolerate before rejecting. Cyberware Rejection appears as a few distinct symptoms: Nausea, dizziness, general fatigue and weakness, and body pains that increase in severity. There are two main ways to combat Cyberware Rejection. The first is to ease up on the cyberware. If that simply won't cut it for you, you can use Neuropozyne to temporarily mitigate the effects. 
+
+
+***
+
+# COMMANDS: 
+> `/cybernetics keepCyberware <true/false>`
+Allows the player to temporarily activate/deactivate the keepCyberware gamerule. It will stay active until the session ends. 
+
+> `/cybernetics implants install @s <item>` 
+Allows the player to install cybernetics without a Surgery Setup. 
+
+> `/cybernetics implants remove @s <item>` 
+Allows the player to uninstall cybernetics without a Surgery Setup. 
+
+> `/cybernetics implants clear @s` 
+Allows the player to clear all cybernetics and revert to default organs. 
+
+> `/cybernetics implants list @s` 
+Creates and displays a list of the player's cybernetics. 
