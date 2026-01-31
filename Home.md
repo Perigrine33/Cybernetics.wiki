@@ -31,3 +31,12 @@ Allows the player to clear all cybernetics and revert to default organs.
 
 > `/cybernetics implants list @s` 
 Creates and displays a list of the player's cybernetics. 
+
+
+
+
+
+***
+
+### CONSIDERATIONS: 
+* Not a requirement, but if you plan to use cybereyes, I recommend using a skin that has the vanilla eye layout until I've set up customizable cybereye locations. 
