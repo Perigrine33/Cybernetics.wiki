@@ -1,1 +1,2 @@
+To utilize cyberware trims apply a trim and a material to any of the four cyberlimbs, or metal plating. Metal plating trims can be seen/used without the need for cyberware, but it looks best on full body conversions. 
 [![implant_trims.png](https://i.postimg.cc/s2BbgkPk/implant_trims.png)](https://postimg.cc/SXhgZtvd)
