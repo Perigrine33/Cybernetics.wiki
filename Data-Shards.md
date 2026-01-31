@@ -8,7 +8,7 @@ Data Shards are chipware that can be slotted into the Chipware Slots implant fro
 * Green Shard - LEARNING - The green shard downloads pattern recognition skills, allowing the user to extract more from experiences. 
 * Cyan Shard - ARCHERY - The cyan shard downloads archery skills, modifying the user's ability to aim with a bow.
 * Blue Shard - SWIMMING - The blue shard downloads swimming skills, modifying the user's ability to move in water. 
-* Purple Shard - CRAFTING - The purple shard downloads crafting skills, allowing the user to double all crafting table outputs. 
+* Purple Shard - TELEPORTATION - The purple shard downloads teleportation skills, allowing the user to negate Ender Pearl damage. 
 * Pink Shard - HUSBANDRY - The pink shard downloads matchmaking skills, allowing the user to double children produced by breeding. 
 * Brown Shard - FARMING - The brown shard downloads farming skills, allowing the user to double crop yields. 
 * Gray Shard - FLIGHT - The gray shard downloads flight skills, allowing the user to improve their speed and handling with an elytra. 
