@@ -11,3 +11,14 @@ Cyberware can be dyed like any other dyeable object, allowing for unique, custom
 ### CYBERWARE TRIMS: 
 To utilize cyberware trims apply a trim and a material to any of the four cyberlimbs, or metal plating. Metal plating trims can be seen/used without the need for cyberware, but it looks best on full body conversions. 
 > [![implant_trims.png](https://i.postimg.cc/s2BbgkPk/implant_trims.png)](https://postimg.cc/SXhgZtvd)
+
+
+***
+
+### PLATED CYBERLIMBS:
+Plated cyberlimbs can be acquired by combining a Plating Template, a corresponding ingot, and a cyberlimb in a smithing table. There are 3 variants: Copper Plated, Iron Plated, and Gold Plated. These limbs do NOT work with full body conversions. They cannot be dyed. You can however apply trims to these limbs. 
+> [![copper_plated_limbs.png](https://i.postimg.cc/YC4vfx1M/copper_plated_limbs.png)](https://postimg.cc/qNTBpyb5)
+> 
+> [![iron_plated_limbs.png](https://i.postimg.cc/8PXF6Yrc/iron_plated_limbs.png)](https://postimg.cc/tYPC02kG)
+> 
+> [![gold_plated_limbs.png](https://i.postimg.cc/wjt1ckh9/gold_plated_limbs.png)](https://postimg.cc/hXB4KTyY)
