@@ -107,8 +107,8 @@ Wetware is the biological equivalent to Cyberware, granting new abilities, but w
 ***
 
 * Polar Bear Fat — Insulates the user against the cold (COLD SWEAT COMPAT)
-* Igniphorus Gland — Allows the user to shoot Dragon Fireballs
-* Fish Gills — Allows the user to breathe underwater
+* Firebreathing Lungs — Allows the user to shoot Dragon Fireballs
+* Waterbreathing Lungs — Allows the user to breathe underwater and in rain
 * Guardian Eye — Allows the user to shoot Guardian Lasers
 * Polar Bear Fur — Negates the freezing status effect
 * Ravager Tendons — Provides strength and durability to the user
@@ -116,4 +116,5 @@ Wetware is the biological equivalent to Cyberware, granting new abilities, but w
 * Tactical Ink Sac — User inflicts blindness on attackers
 * Aerostatic Gryobladder — User gains some flight abilities
 * Grassfed Stomach — User gains the ability to eat grass and wheat
-* Spider’s Spinneret - Allows the user to ensnare prey with webbing 
+* Webshooting Arms & Intestines - Allows the user to ensnare prey with webbing 
+* Spider Eyes - Grants the user spider vision
