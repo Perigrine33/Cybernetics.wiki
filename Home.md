@@ -17,6 +17,11 @@ Keep in mind that if you install cyberware without fulfilling the energy require
 ### HUMANITY: 
 All cyberware has a humanity consumption value. Your humanity is the stat that defines how much cyberware your body can tolerate before rejecting. Cyberware Rejection appears as a few distinct symptoms: Nausea, dizziness, general fatigue and weakness, and body pains that increase in severity. There are two main ways to combat Cyberware Rejection. The first is to ease up on the cyberware. If that simply won't cut it for you, you can use Neuropozyne to temporarily mitigate the effects. 
 
+***
+
+### CRAFTING BLOCKS: 
+* ENGINEERING TABLE - Allows the user to craft Cyberware. 
+* GRAFTING TABLE - Allows the user to graft together biological components to make Wetware Upgrades. 
 
 ***
 
