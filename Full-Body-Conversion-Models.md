@@ -52,4 +52,4 @@ There are 8 Full Body Replacement Models to choose from, each with their own foc
 * The Genos Model - This model focuses on combat and speed. Need to catch up to your godlike master? Get the Genos model today! 
 > [![genos.webp](https://i.postimg.cc/qq7skTyH/genos.webp)](https://postimg.cc/47r75jWW)
 
-> [![wingman_set.webp](https://i.postimg.cc/XJLKSJGY/wingman_set.webp)](https://postimg.cc/0M6K790T)
+> [![genos_set.webp](https://i.postimg.cc/3NwXKTm5/genos_set.webp)](https://postimg.cc/xJWJRB6t)
