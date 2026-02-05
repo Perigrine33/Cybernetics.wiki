@@ -59,6 +59,7 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 * Neural Contextualizer — Automatically equips the required tool if it is in the user's inventory
 * I.D.E.M. — (InterDimensional Escape Module) Allows the user to escape to another dimension for 15 seconds
 * Chipware Slot - Can be used to install Data Shards that improve player abilities by downloading skills
+* Spelljammer - Prevents the casting of most spells in a 25 block radius | Requires Brain. (IRON'S SPELLS & SPELLBOOKS COMPAT)
 
 ### HEART UPGRADES
 * Mechanical Heart — Negates weakness status effects
@@ -81,6 +82,7 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 * Magic Catalyst — Generates a large amount of energy from conflicting Redstone and Lapis wavelengths
 * Metabolic Converter — Generates energy from metabolic function | Requires Intestines
 * Dense Battery — Stores a large amount of energy from a Charging Block
+* Mana Capacitor - Stores an extra 100 mana (IRON'S SPELLS & SPELLBOOKS COMPAT)
 
 ### SKIN UPGRADES
 * Arterial Turbine — Generates energy from user movement | Stacks up to 4x
@@ -94,6 +96,7 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 * Synthetic Setules — Allows the user to climb walls like a spider
 * Enhanced Sweat Glands — Releases large amounts of sweat to release heat (COLD SWEAT COMPAT)
 * Metal Plating — Titanium plate skin replacement
+* Mana Assimilator - Absorbs mana to generate energy | Stacks up to 3x (IRON'S SPELLS & SPELLBOOKS COMPAT)
 
 ### MUSCLE UPGRADES
 * Synthetic Muscle — Grants extra speed and strength
