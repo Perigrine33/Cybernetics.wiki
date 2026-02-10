@@ -42,7 +42,7 @@ There are 8 Full Body Replacement Models to choose from, each with their own foc
 * The Wingman Model - This model focuses on elytra flight. Anyone can be a professional pilot with the Wingman Model. (ONLY ACCESIBLE WITH CAELUS API INSTALLED!)
 > [![wingman.webp](https://i.postimg.cc/GtpFcCGp/wingman.webp)](https://postimg.cc/MMhMDgsk)
 
-> [![wingman_set.webp](https://i.postimg.cc/XJLKSJGY/wingman_set.webp)](https://postimg.cc/0M6K790T)
+> [![Wingman-Set.png](https://i.postimg.cc/Xqs9Cn40/Wingman-Set.png)](https://postimg.cc/xNbkrDXs)
 
 * The Copernicus Model - This model focuses on space travel. No need to catch a breath anymore. Just hold it! For three days! (ONLY ACCESSIBLE WITH CREATE: NORTHSTAR REDUX INSTALLED!)
 > [![copernicus.webp](https://i.postimg.cc/tJg3XjWb/copernicus.webp)](https://postimg.cc/S2w2rHg1)
