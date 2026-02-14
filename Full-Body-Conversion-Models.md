@@ -1,6 +1,7 @@
 Full Body Replacement Models are activated by installing specific sets of cyberware. These can be customized further by dyeing Metal Plating and Cybereyes to change the color scheme. You can also still add cyberware on top of these sets. 
+THESE SETS DO NOT INCLUDE POWER REQUIREMENTS, BUT THEY DO IN FACT REQUIRE POWER, JUST LIKE EVERYTHING ELSE. 
 
-There are 8 Full Body Replacement Models to choose from, each with their own focuses. 
+There are 10 Full Body Replacement Models to choose from, each with their own focuses. 
 
 ***
 
