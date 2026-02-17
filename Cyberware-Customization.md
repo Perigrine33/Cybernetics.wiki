@@ -22,3 +22,18 @@ Plated cyberlimbs can be acquired by combining a Plating Template, a correspondi
 > [![iron_plated_limbs.png](https://i.postimg.cc/8PXF6Yrc/iron_plated_limbs.png)](https://postimg.cc/tYPC02kG)
 > 
 > [![gold_plated_limbs.png](https://i.postimg.cc/wjt1ckh9/gold_plated_limbs.png)](https://postimg.cc/hXB4KTyY)
+
+
+***
+
+### CYBEREYE CONFIGURATION: 
+Cybereye appearance can be customized to match your skin. Open the Game Menu, and click the Cybereye Icon. Click L or R to start aligning your eyes. Match the red highlight with your skin's irises, and click save. Now when you install dyed cybereyes, the highlights will show up in the right place. 
+> [![Cybereye_Config.png](https://i.postimg.cc/KcgXLwHB/Cybereye_Config.png)](https://postimg.cc/Z0ZDz7Z5)
+
+
+***
+
+
+### HUD CONFIGURATION: 
+The HUD layout and color can be configured. First, to color the HUD, dye your cybereyes. Then to customize the display, open the Game Menu, and click the HUDJack Icon. There you can toggle the displays to your liking. 
+> [![HUD-Config.png](https://i.postimg.cc/L4rJ3d4x/HUD-Config.png)](https://postimg.cc/WtwpsHkZ)
