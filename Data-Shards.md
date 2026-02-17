@@ -17,3 +17,4 @@ Data Shards are chipware that can be slotted into the Chipware Slots implant fro
 ***
 
 * Biochip - Downloads the user's consciousness when installed for 28 consecutive in game days. This can be used to install a Cerebral Processing Unit. 
+* Infolog - Allows the user to write, like a digital Book & Quill. 
