@@ -1,5 +1,6 @@
 # CYBERWARE: 
 If you hadn't already figured it out, cyberware is the basis of this mod. With it, you can upgrade your fleshy body in various ways, granting you new skills, abilities, strengths, and weaknesses. Some cyberware synergizes well with others, and some completely negate others. Chrome responsibly. 
+> Be sure to check preset keybinds 
 
 ***
 
