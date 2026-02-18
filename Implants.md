@@ -4,16 +4,11 @@ If you hadn't already figured it out, cyberware is the basis of this mod. With i
 ***
 
 ### BASE CYBERWARE
-* Right Cyberleg — Cybernetic Right Leg 
-> Dyeable & Trimmable
-* Left Cyberleg — Cybernetic Left Leg 
-> Dyeable & Trimmable
-* Right Cyberarm — Cybernetic Right Arm 
-> Dyeable & Trimmable
-* Left Cyberarm — Cybernetic Left Arm 
-> Dyeable & Trimmable
-* Cybereyes — Cybernetic eyes 
-> Dyeable & Trimmable
+* Right Cyberleg — Cybernetic Right Leg (Dyeable & Trimmable)
+* Left Cyberleg — Cybernetic Left Leg (Dyeable & Trimmable)
+* Right Cyberarm — Cybernetic Right Arm (Dyeable & Trimmable)
+* Left Cyberarm — Cybernetic Left Arm (Dyeable & Trimmable)
+* Cybereyes — Cybernetic eyes (Dyeable & Trimmable)
 * Linear Frame — Cybernetic skeleton
 
 ### EYE UPGRADES
