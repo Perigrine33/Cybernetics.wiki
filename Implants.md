@@ -4,11 +4,16 @@ If you hadn't already figured it out, cyberware is the basis of this mod. With i
 ***
 
 ### BASE CYBERWARE
-* Right Cyberleg — Cybernetic Right Leg (Dyeable)
-* Left Cyberleg — Cybernetic Left Leg (Dyeable)
-* Right Cyberarm — Cybernetic Right Arm (Dyeable)
-* Left Cyberarm — Cybernetic Left Arm (Dyeable)
-* Cybereyes — Cybernetic eyes (Dyeable)
+* Right Cyberleg — Cybernetic Right Leg 
+> Dyeable & Trimmable
+* Left Cyberleg — Cybernetic Left Leg 
+> Dyeable & Trimmable
+* Right Cyberarm — Cybernetic Right Arm 
+> Dyeable & Trimmable
+* Left Cyberarm — Cybernetic Left Arm 
+> Dyeable & Trimmable
+* Cybereyes — Cybernetic eyes 
+> Dyeable & Trimmable
 * Linear Frame — Cybernetic skeleton
 
 ### EYE UPGRADES
@@ -95,7 +100,7 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 * Subdermal Spikes — Applies the Thorns effect when attacked
 * Synthetic Setules — Allows the user to climb walls like a spider
 * Enhanced Sweat Glands — Releases large amounts of sweat to release heat (COLD SWEAT COMPAT)
-* Metal Plating — Titanium plate skin replacement
+* Metal Plating — Titanium plate skin replacement (Dyeable & Trimmable)
 * Mana Assimilator - Absorbs mana to generate energy | Stacks up to 3x (IRON'S SPELLS & SPELLBOOKS COMPAT)
 
 ### MUSCLE UPGRADES
