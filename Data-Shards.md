@@ -1,4 +1,8 @@
-Data Shards are chipware that can be slotted into the Chipware Slots implant from the Player Inventory. While installed, these shards grant unique ability modifiers. 
+Data Shards are chips that store programs, skills, or data. 
+
+***
+
+# SKILL SHARDS
 
 ***
 
@@ -18,3 +22,17 @@ Data Shards are chipware that can be slotted into the Chipware Slots implant fro
 
 * Biochip - Downloads the user's consciousness when installed for 28 consecutive in game days. This can be used to install a Cerebral Processing Unit. 
 * Infolog - Allows the user to write, like a digital Book & Quill. 
+
+*** 
+
+* QUICKHACKS 
+
+*** 
+
+* Overheat.exe - Success Rate: 75% - Overheats processors to start burning the target from the inside out 
+* Reboot.exe - Success Rate: 65% - Reboots all systems 
+* Scramble.exe - Success Rate: 80% - Scrambles motor control and directional capabilities
+* Optic_Malfunction.exe - Success Rate: 80% - Short-circuits cyberoptics, causing temporary malfunction 
+* Cyberpsychosis.exe - Success Rate: 15% - A cyberpsychosis emulator
+* Behind_You.exe - Success Rate: 95% - An auditory processing bug that plays hostile audio behind the target
+* Drain.exe - Success Rate: 75% - Makes cyberware energy consumption as inefficient as possible
