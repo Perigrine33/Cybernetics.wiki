@@ -3,7 +3,7 @@ Data Shards are chips that store programs, skills, or data.
 ***
 
 # SKILL SHARDS
-
+These can be installed in Chipware Slots, found in the player's inventory when Chipware Slots are implanted. 
 * Red Shard - COMBAT - The red shard downloads martial arts skills, modifying the user's combat abilities. 
 * Orange Shard - MINING - The orange shard downloads mining skills, modifying the user's mining abilities. 
 * Yellow Shard - HAGGLING - The yellow shard downloads haggling skills, modifying the user's trading costs. 
@@ -24,11 +24,11 @@ Data Shards are chips that store programs, skills, or data.
 *** 
 
 # QUICKHACKS 
-
-* Overheat.exe - Success Rate: 75% - Overheats processors to start burning the target from the inside out 
-* Reboot.exe - Success Rate: 65% - Reboots all systems 
-* Scramble.exe - Success Rate: 80% - Scrambles motor control and directional capabilities
-* Optic_Malfunction.exe - Success Rate: 80% - Short-circuits cyberoptics, causing temporary malfunction 
-* Cyberpsychosis.exe - Success Rate: 15% - A cyberpsychosis emulator
-* Behind_You.exe - Success Rate: 95% - An auditory processing bug that plays hostile audio behind the target
-* Drain.exe - Success Rate: 75% - Makes cyberware energy consumption as inefficient as possible
+These can be installed on a Cyberdeck when a Cyberdeck is implanted.
+* Overheat.exe - _Success Rate: 75% _- Overheats processors to start burning the target from the inside out 
+* Reboot.exe - _Success Rate: 65%_ - Reboots all systems 
+* Scramble.exe - _Success Rate: 80%_ - Scrambles motor control and directional capabilities
+* Optic_Malfunction.exe - _Success Rate: 80%_ - Short-circuits cyberoptics, causing temporary malfunction 
+* Cyberpsychosis.exe - _Success Rate: 15%_ - A cyberpsychosis emulator
+* Behind_You.exe - _Success Rate: 95%_ - An auditory processing bug that plays hostile audio behind the target
+* Drain.exe - _Success Rate: 75%_ - Makes cyberware energy consumption as inefficient as possible
