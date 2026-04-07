@@ -4,8 +4,6 @@ Data Shards are chips that store programs, skills, or data.
 
 # SKILL SHARDS
 
-***
-
 * Red Shard - COMBAT - The red shard downloads martial arts skills, modifying the user's combat abilities. 
 * Orange Shard - MINING - The orange shard downloads mining skills, modifying the user's mining abilities. 
 * Yellow Shard - HAGGLING - The yellow shard downloads haggling skills, modifying the user's trading costs. 
@@ -26,8 +24,6 @@ Data Shards are chips that store programs, skills, or data.
 *** 
 
 # QUICKHACKS 
-
-*** 
 
 * Overheat.exe - Success Rate: 75% - Overheats processors to start burning the target from the inside out 
 * Reboot.exe - Success Rate: 65% - Reboots all systems 
