@@ -25,7 +25,7 @@ Data Shards are chips that store programs, skills, or data.
 
 *** 
 
-* QUICKHACKS 
+# QUICKHACKS 
 
 *** 
 
