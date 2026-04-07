@@ -49,5 +49,12 @@ Creates and displays a list of the player's cybernetics.
 
 ***
 
-### CONSIDERATIONS: 
-* Not a requirement, but if you plan to use cybereyes, I recommend using a skin that has the vanilla eye layout until I've set up customizable cybereye locations. 
+### CONFIGS: 
+* Base Humanity Value - Default: 100  |  Allows for custom max humanity values between 50-1000
+* Keep Cyberware On Death - Default: False  |  Allows players to retain cyberware on death when enabled 
+* Scale Surgery Damage - Default: False  |  Makes surgery damage scale with implant/removal count when enabled (this can kill you) 
+* Epilepsy Mode - Default False  |  Disables anything that might cause an epileptic siezure 
+* Engineering Table Deconstruction Rolls  |  Determines what items are returned by the Engineering Table Deconstructor for fresh cyberware
+* Engineering Table Scavenged Deconstruction Rolls  |  Determines what items are returned by the Engineering Table Deconstructor for scavenged cyberware
+* Entity Slot Rolls  |  Determines the likelihood of cyberentities spawning with items in specific slot types 
+* Entity Cyberware Rolls  |  Determines what cyberware cyberentities can spawn with, and the likelihood as well 
