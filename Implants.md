@@ -49,6 +49,7 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 * Spinal Injector — Allows the user to store and use up to 4 potions with extra duration | Requires Linear Frame
 * Sandevistan - Grants the user immense speed for a short time 
 * Titanium Skull - Provides protection against elytra wall damage | Requires Linear Frame
+* Voltaic Capacitor Frame - Provides resistance to EMP, and even turns it into extra energy | Replaces Skeleton
 
 ### BRAIN UPGRADES
 * Cerebral Processing Unit - An artificial brain that triples XP, and doubles insomnia time | Replaces Brain 
@@ -60,11 +61,15 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 * Neural Contextualizer — Automatically equips the required tool if it is in the user's inventory
 * I.D.E.M. — (InterDimensional Escape Module) Allows the user to escape to another dimension for 15 seconds
 * Chipware Slot - Can be used to install Data Shards that improve player abilities by downloading skills
-* Spelljammer - Prevents the casting of most spells in a 25 block radius | Requires Brain. (IRON'S SPELLS & SPELLBOOKS COMPAT)
+* Spelljammer - Prevents the casting of most spells in a 25 block radius | Requires Brain (IRON'S SPELLS & SPELLBOOKS COMPAT)
+* Cyberdeck - Allows the player to store and execute quickhacks on cybernetic enemies | Requires Brain or Cerebral Processing Unit
+* ICE Defence Protocol - Provides a 75% chance to negate incoming quickhacks 
+* Neural Processor - Doubles XP intake, and attack speed, and allows interfacing with exosuits | Requires Brain 
 
 ### HEART UPGRADES
 * Mechanical Heart — Negates weakness status effects
 * Cardiovascular Coupler — Generates energy from the beating of an organic heart | Requires Heart
+* Magic Catalyst — Generates a large amount of energy from conflicting Redstone and Lapis wavelengths
 * Creeperheart — Explodes the user when killed | Requires Heart
 * Internal Defibrillator — Revives the user 1 time when killed | Requires Heart
 * Stem Cell Synthesizer — Provides regeneration when health drops below 5
@@ -82,8 +87,9 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 * Liver Filter — Negates all negative status effects
 * Magic Catalyst — Generates a large amount of energy from conflicting Redstone and Lapis wavelengths
 * Metabolic Converter — Generates energy from metabolic function | Requires Intestines
-* Dense Battery — Stores a large amount of energy from a Charging Block
+* Dense Battery - Stores a large amount of energy from a Charging Block
 * Mana Capacitor - Stores an extra 100 mana (IRON'S SPELLS & SPELLBOOKS COMPAT)
+* Heat Engine - Generates energy from burning fuels, and doubles as a furnace 
 
 ### SKIN UPGRADES
 * Arterial Turbine — Generates energy from user movement | Stacks up to 4x
@@ -111,14 +117,18 @@ Wetware is the biological equivalent to Cyberware, granting new abilities, but w
 ***
 
 * Polar Bear Fat — Insulates the user against the cold (COLD SWEAT COMPAT)
-* Firebreathing Lungs — Allows the user to shoot Dragon Fireballs
-* Waterbreathing Lungs — Allows the user to breathe underwater and in rain
-* Guardian Eye — Allows the user to shoot Guardian Lasers
-* Polar Bear Fur — Negates the freezing status effect
-* Ravager Tendons — Provides strength and durability to the user
-* Sculk Lungs — Allows the user to emit a sonic shriek attack
-* Tactical Ink Sac — User inflicts blindness on attackers
-* Aerostatic Gryobladder — User gains some flight abilities
-* Grassfed Stomach — User gains the ability to eat grass and wheat
-* Webshooting Arms & Intestines - Allows the user to ensnare prey with webbing 
-* Spider Eyes - Grants the user spider vision
+* Firebreathing Lungs — Allows the user to shoot Dragon Fireballs | Replaces Lungs 
+* Ender Dragon Skin - Grants immunity to dragon's fire, and increases armor | Replaces Skin
+* Waterbreathing Lungs — Allows the user to breathe underwater and in rain | Replaces Lungs
+* Guardian Eye — Allows the user to shoot Guardian Lasers 
+* Polar Bear Fur — Negates the freezing status effect | Replaces Skin
+* Ravager Tendons — Provides strength and durability to the user | Replaces Muscle
+* Sculk Lungs — Allows the user to emit a sonic shriek attack | Replaces Lungs
+* Warden Antlers - Allows the user to see with sounds | Replaces Eyes
+* Sculk Heart - Creates a steady heartbeat rhythm, and gives nearby players the darkness effect, but will slowly infect the player | Replaces Heart 
+* Tactical Ink Sac — User inflicts blindness on attackers | Replaces Intestines
+* Aerostatic Gryobladder — User gains some flight abilities | Replaces Lungs
+* Grassfed Stomach — User gains the ability to eat grass and wheat | Replaces Intestines
+* Webshooting Arms & Intestines - Allows the user to ensnare prey with webbing | Replaces Arms or Intestines
+* Spider Eyes - Grants the user spider vision | Replaces Eyeballs
+* Blastema Infused Skeleton - Grants regeneration to users, working better with fewer cybernetics, but any more than 8 implants prevents regeneration | Replaces Skeleton
