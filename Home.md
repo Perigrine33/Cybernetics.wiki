@@ -4,8 +4,9 @@
 
 # GETTING STARTED:
 1. Craft an Engineering Table. This will be the basis for your revolution. With this you can craft and disassemble all cyberware. 
-2. Find a Netherite Quantum Processor. You can get this from Nether Fortresses, Bastions, and even Ominous Vaults. This will allow you to build the Robosurgeon, a thinking machine capable of installing cybernetic implants into your body. Open the GUI to configure your cybernetic build. 
-3. Craft a Surgery Chamber. Put the Robosurgeon on top of it and you'll be able to install cyberware by walking in and closing the door behind you. 
+2. Find a Ripper Clinic. In this building you will find a Surgery Table and a Ripper who will install your cyberware for you. Be wary though, if his Trustworthiness is too low, he might steal an implant from you instead of installing it. To increase his Trustworthiness, show him how profitable you are by trading with him. 
+3. Find a Netherite Quantum Processor. You can get this from Nether Fortresses, Bastions, and even Ominous Vaults. This will allow you to build the Robosurgeon, a thinking machine capable of installing cybernetic implants into your body. Open the GUI to configure your cybernetic build. 
+4. Craft a Surgery Chamber. Put the Robosurgeon on top of it and you'll be able to install cyberware by walking in and closing the door behind you. 
 
 ***
 
@@ -24,6 +25,12 @@ All cyberware has a humanity consumption value. Your humanity is the stat that d
 ### CRAFTING BLOCKS: 
 * ENGINEERING TABLE - Allows the user to craft Cyberware. 
 * GRAFTING TABLE - Allows the user to graft together biological components to make Wetware Upgrades. 
+
+***
+
+### SURGERY: 
+* SURGERY TABLE - A bed that allows a nearby Ripper or player to install your cybernetics. To open the UI, right click the table. To lay on the table, shift-right click the table. To let a Ripper perform surgery on you, pay him emeralds in his Payment UI. To perform surgery on another player while they are on the table, shift-right click them to begin the surgery minigame. To view/change another players implants, right click the table while they are on it. 
+* SURGERY CHAMBER + ROBOSURGEON - A chamber with a robotic surgeon that can install your implants cleanly and efficiently without the need for a morally questionable player or Ripper. Just right click the Robosurgeon to open the UI, mark your implants for install/removal, and then enter the chamber, closing the door behind you. Be sure to wait for the "ding" sound before opening the chamber again to avoid interrupting your surgery. 
 
 ***
 
