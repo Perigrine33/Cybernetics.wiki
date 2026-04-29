@@ -26,11 +26,12 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 * Arm Cannon — Can launch various items and projectiles | Requires Cyberarm
 * Quickdraw Flywheel — Rapidly draws bows and crossbows | Requires Cyberarm
 * Retractable Claws — Retractable combat claws | Requires Cyberarm
-* Crafting Hands — Grants the user the ability to craft in a 3x3 grid without a Crafting Table | Requires Cyberarm
+* Fine Manipulators — Grants the user the ability to craft in a 3x3 grid without a Crafting Table | Requires Cyberarm
 * Drillfist — Allows the user to mine anything without a tool (at the cost of a useable hand) | Requires Cyberarm)
 * Firestarter — Can ignite creatures and blocks | Requires Cyberarm
 * Pneumatic Wrist — Adds knockback to melee attacks and +2 Block Reach | Requires Cyberarm
 * Reinforced Knuckles — Allows the user to mine stone level blocks without a tool | Requires Cyberarm
+* Ripper Claw - Grants the user higher margin of success when performing manual surgery | Requires Cyberarm 
 
 ### LEG UPGRADES
 * Metal Detector — Can detect magnetic blocks up to 15 blocks below the user | Requires Cyberleg
@@ -49,7 +50,7 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 * Spinal Injector — Allows the user to store and use up to 4 potions with extra duration | Requires Linear Frame
 * Sandevistan - Grants the user immense speed for a short time 
 * Titanium Skull - Provides protection against elytra wall damage | Requires Linear Frame
-* Voltaic Capacitor Frame - Provides resistance to EMP, and even turns it into extra energy | Replaces Skeleton
+* High Voltaic Capacitor Frame - Provides resistance to EMP, and even turns it into extra energy | Replaces Skeleton
 
 ### BRAIN UPGRADES
 * Cerebral Processing Unit - An artificial brain that triples XP, and doubles insomnia time | Replaces Brain 
@@ -61,9 +62,9 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 * Neural Contextualizer — Automatically equips the required tool if it is in the user's inventory
 * I.D.E.M. — (InterDimensional Escape Module) Allows the user to escape to another dimension for 15 seconds
 * Chipware Slot - Can be used to install Data Shards that improve player abilities by downloading skills
-* Spelljammer - Prevents the casting of most spells in a 25 block radius | Requires Brain (IRON'S SPELLS & SPELLBOOKS COMPAT)
+* SpellJammer - Prevents the casting of most spells in a 25 block radius | Requires Brain (IRON'S SPELLS & SPELLBOOKS COMPAT)
 * Cyberdeck - Allows the player to store and execute quickhacks on cybernetic enemies | Requires Brain or Cerebral Processing Unit
-* ICE Defence Protocol - Provides a 75% chance to negate incoming quickhacks 
+* ICE Defense Protocol - Provides a 75% chance to negate incoming quickhacks 
 * Neural Processor - Doubles XP intake, and attack speed, and allows interfacing with exosuits | Requires Brain 
 
 ### HEART UPGRADES
@@ -101,12 +102,13 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 * Subdermal Armor — Provides 1 armor levels | Stacks up to 5x
 * Subdermal Spikes — Applies the Thorns effect when attacked
 * Synthetic Setules — Allows the user to climb walls like a spider
+* Interchangeable Faceplate - Allows the user to wear different faces to change the displayed username and skin 
 * Enhanced Sweat Glands — Releases large amounts of sweat to release heat (COLD SWEAT COMPAT)
 * Metal Plating — Titanium plate skin replacement (Dyeable & Trimmable)
 * Mana Assimilator - Absorbs mana to generate energy | Stacks up to 3x (IRON'S SPELLS & SPELLBOOKS COMPAT)
 
 ### MUSCLE UPGRADES
-* Synthetic Muscle — Grants extra speed and strength
+* Myomer Muscle — Grants extra speed and strength
 * Wired Reflexes — Turns the user to face attackers
 
 ***
@@ -117,7 +119,7 @@ Wetware is the biological equivalent to Cyberware, granting new abilities, but w
 ***
 
 * Polar Bear Fat — Insulates the user against the cold (COLD SWEAT COMPAT)
-* Firebreathing Lungs — Allows the user to shoot Dragon Fireballs | Replaces Lungs 
+* Dragon Lungs — Allows the user to shoot Dragon Fireballs | Replaces Lungs 
 * Ender Dragon Skin - Grants immunity to dragon's fire, and increases armor | Replaces Skin
 * Waterbreathing Lungs — Allows the user to breathe underwater and in rain | Replaces Lungs
 * Guardian Eye — Allows the user to shoot Guardian Lasers 
@@ -127,7 +129,7 @@ Wetware is the biological equivalent to Cyberware, granting new abilities, but w
 * Warden Antlers - Allows the user to see with sounds | Replaces Eyes
 * Sculk Heart - Creates a steady heartbeat rhythm, and gives nearby players the darkness effect, but will slowly infect the player | Replaces Heart 
 * Tactical Ink Sac — User inflicts blindness on attackers | Replaces Intestines
-* Aerostatic Gryobladder — User gains some flight abilities | Replaces Lungs
+* Aerostatic Gyrobladder — User gains some flight abilities | Replaces Lungs
 * Grassfed Stomach — User gains the ability to eat grass and wheat | Replaces Intestines
 * Webshooting Arms & Intestines - Allows the user to ensnare prey with webbing | Replaces Arms or Intestines
 * Spider Eyes - Grants the user spider vision | Replaces Eyeballs
