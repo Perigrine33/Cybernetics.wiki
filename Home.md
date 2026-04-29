@@ -73,3 +73,14 @@ Creates and displays a list of the player's cybernetics.
 > **Entity Slot Rolls**  |  Determines the likelihood of cyberentities spawning with items in specific slot types 
 
 > **Entity Cyberware Rolls**  |  Determines what cyberware cyberentities can spawn with, and the likelihood as well 
+
+***
+
+### THE LORE:
+Thousands of years ago, the ancient builders reached the absolute height of technological power. Their world was ruled by vast corporations that treated the human body like hardware: something to upgrade, modify, license, and control. Flesh was spliced with engineered organs, bone was reinforced with metal, nerves were wired into machines, and entire lives depended on implanted systems owned by companies that demanded constant payment just to keep them powered. Beyond the body, dangerous artificial intelligences prowled the old network, until the only way to stop them was to shatter the internet itself into countless isolated fragments.
+
+Eventually, the people rebelled. Desperate to free themselves from corporate control, a small group created a self-sustaining virus meant to power cyberware without expensive energy infrastructure. It was supposed to be liberation. Instead, it evolved. Within weeks, the virus had become something monstrous, twisting bodies and minds into the first cybernetic undead. Civilization collapsed in less than a month, leaving behind ruined clinics, buried laboratories, and broken networks still waiting for masters who would never return. And now you must uncover the technology that destroyed the old world, rebuild yourself piece by piece, and decide whether cybernetics will help you take the world back — or finish what the ancients started. 
+
+*** 
+
+### FAQ: 
