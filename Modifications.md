@@ -134,3 +134,19 @@ Wetware is the biological equivalent to Cyberware, granting new abilities, but w
 * Webshooting Arms & Intestines - Allows the user to ensnare prey with webbing | Replaces Arms or Intestines
 * Spider Eyes - Grants the user spider vision | Replaces Eyeballs
 * Blastema Infused Skeleton - Grants regeneration to users, working better with fewer cybernetics, but any more than 8 implants prevents regeneration | Replaces Skeleton
+
+***
+
+# CYBERCHEMS: 
+Cyberchems are chemical modifiers supplied by my addon mod, Cybernetics: Cyberchems. 
+
+***
+
+* Roid - Increases size, strength, and speed. Does not scale with doses. 10% chance to inflict addiction when dosed. -10 humanity penalty, -5 per each subsequent dose. 
+* Stim - Allows the user a chance to dodge incoming damage. Dodge chance scales with doses, from 20% (level 1) to 90% (level 4). 10% chance to inflict addiction when dosed. -5 humanity penalty per dose. 
+* Black Lace - Obscures health bar, but grants immunity to Wither, and minimizes incoming damage. Damage reduction scales with doses, from 40% (level 1) to 80% (level 4). 10% chance to inflict addiction when dosed. -15 humanity penalty, -5 per each subsequent dose. After effects include brief and random bouts of Wither. 
+* Immunoboost - Clears negative effects. Does not scale with doses. -25 humanity penalty. 
+* Warp - A one time teleportation in a 64x64 grid. Does not scale with doses. Gives the user a brief bout of nausea. 
+* Addictol - Clears Addiction after the effect ends. During this time, the user is weak, slow, and unable to fight or defend themselves. 
+
+* Addiction Effect - Not a cyberchem. When this effect is incurred, the player begins to shake, and becomes weak, slow, and unable to fight or defend themselves. This effect will last 7 in game days without Addictol intervention. 
