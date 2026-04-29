@@ -54,3 +54,8 @@ There are 10 Full Body Replacement Models to choose from, each with their own fo
 > [![genos.webp](https://i.postimg.cc/qq7skTyH/genos.webp)](https://postimg.cc/47r75jWW)
 
 > [![genos_set.webp](https://i.postimg.cc/3NwXKTm5/genos_set.webp)](https://postimg.cc/xJWJRB6t)
+
+* The Kildare Model - This model focuses on surgery. Killed too many of your friends on the table? Not anymore! 
+> [![Kildare.png](https://i.postimg.cc/vHY4Gk7t/Kildare.png)](https://postimg.cc/vDKYzPN4)
+
+> [![Kildare_Set.png](https://i.postimg.cc/wTq19Z5c/Kildare_Set.png)](https://postimg.cc/5jr43PR6)
