@@ -1,4 +1,5 @@
-Data Shards are chips that store programs, skills, or data. 
+Data Shards are chips that store programs, skills, or data. These can all be found in Mineshafts, and sometimes in Trial Chambers, not including the Infolog or the Biochip, both of which can be crafted. 
+
 
 ***
 
@@ -24,7 +25,7 @@ These can be installed in Chipware Slots, found in the player's inventory when C
 *** 
 
 # QUICKHACKS 
-These can be installed on a Cyberdeck when a Cyberdeck is implanted.
+These can be installed on a Cyberdeck when a Cyberdeck is implanted. 
 * Overheat.exe - _Success Rate: 75% _- Overheats processors to start burning the target from the inside out 
 * Reboot.exe - _Success Rate: 65%_ - Reboots all systems 
 * Scramble.exe - _Success Rate: 80%_ - Scrambles motor control and directional capabilities
