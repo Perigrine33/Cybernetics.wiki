@@ -35,8 +35,8 @@ Cybereye appearance can be customized to match your skin. Open the Game Menu, an
 
 
 ### HUD CONFIGURATION: 
-The HUD layout and color can be configured. First, to color the HUD, dye your cybereyes. Then to customize the display, open the Game Menu, and click the HUDJack Icon. There you can toggle the displays to your liking. 
-> [![HUD-Config.png](https://i.postimg.cc/L4rJ3d4x/HUD-Config.png)](https://postimg.cc/WtwpsHkZ)
+The HUD layout and color can be configured. First, to color the HUD, dye your cybereyes. Then to customize the display, open the Game Menu, and click the HUDJack Icon. There you can toggle the displays, click and drag to move each individual widget, and click and scroll to resize them. 
+> [![Hud-Config.png](https://i.postimg.cc/sgHG22Cs/Hud-Config.png)](https://postimg.cc/tsP4SpgM)
 
 
 ***
