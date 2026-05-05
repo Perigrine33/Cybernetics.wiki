@@ -37,3 +37,17 @@ Cybereye appearance can be customized to match your skin. Open the Game Menu, an
 ### HUD CONFIGURATION: 
 The HUD layout and color can be configured. First, to color the HUD, dye your cybereyes. Then to customize the display, open the Game Menu, and click the HUDJack Icon. There you can toggle the displays to your liking. 
 > [![HUD-Config.png](https://i.postimg.cc/L4rJ3d4x/HUD-Config.png)](https://postimg.cc/WtwpsHkZ)
+
+
+***
+
+
+### TATTOOS: 
+Tattoos can be used to modify the player skin in game, or to modify the appearance of cybernetics. To upload a tattoo, enter the Tattoo Config, found in the Game Menu. Click upload, and select the skin file. Server tattoo upload rule can be changed in the config. To learn more about this check the Config section on the [HOME PAGE](https://github.com/Perigrine33/Create-Cybernetics/wiki). Tattoos can only be applied to a player who has either Skin or SynthSkin installed. Once you have uploaded a tattoo, find a TatHog in the nether and pay him 5 Gold to apply a selected tattoo. The tattoo can be removed by replacing your skin. 
+> REQUIREMENTS: 
+
+> Tattoos must overlay the texture of a normal player skin to be applied properly. 
+
+> Tattoos must not exceed 64x64 pixels, or 256 KB. 
+
+> Make sure to follow the rules of the server concerning tattoos when uploading. 
