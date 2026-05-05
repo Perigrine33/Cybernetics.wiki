@@ -64,7 +64,13 @@ Creates and displays a list of the player's cybernetics.
 
 > **Scale Surgery Damage** - `Default: False`  |  Makes surgery damage scale with implant/removal count when enabled (this can kill you) 
 
-> **Epilepsy Mode** - `Default False`  |  Disables anything that might cause an epileptic siezure 
+> **Epilepsy Mode** - `Default: False`  |  Disables anything that might cause an epileptic siezure 
+
+> **Tattoo Upload Mode** - `Default: ANY_PLAYER_AUTO_APPROVE`  |  Determines how tattoo uploads are handled 
+* `SERVER_FILES_ONLY = Only PNGs manually placed in the server tattoo folder are available.`
+* `OP_ONLY_AUTO_APPROVE = Only operators may upload tattoos, and uploads are immediately approved.`
+* `ANY_PLAYER_PENDING_APPROVAL = Any player may upload tattoos, but uploads must be approved by an admin before appearing.`
+* `ANY_PLAYER_AUTO_APPROVE = Any player may upload tattoos, and uploads are immediately approved. Not recommended for public servers.`
 
 > **Engineering Table Deconstruction Rolls**  |  Determines what items are returned by the Engineering Table Deconstructor for fresh cyberware
 
