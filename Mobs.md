@@ -29,4 +29,4 @@
 > [![pigstrom_4.png](https://i.postimg.cc/Hn3CXPzZ/pigstrom_4.png)](https://postimg.cc/hQJwqsHT)
 
 * TatHog - These guys are retirees from an abolished gang. They will tattoo you for a price. 
-> 
+> [![Tat-Hog.png](https://i.postimg.cc/44tHPwvm/Tat-Hog.png)](https://postimg.cc/mhLr2Y5s)
