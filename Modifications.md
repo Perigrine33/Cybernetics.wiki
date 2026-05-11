@@ -24,6 +24,7 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 
 ### ARM UPGRADES
 * Arm Cannon — Can launch various items and projectiles | Requires Cyberarm
+* Electric Arc Cannon — Allows the user to fire lightning at the cost of high energy drain, and use of an arm | Replaces Cyberarm
 * Quickdraw Flywheel — Rapidly draws bows and crossbows | Requires Cyberarm
 * Retractable Claws — Retractable combat claws | Requires Cyberarm
 * Fine Manipulators — Grants the user the ability to craft in a 3x3 grid without a Crafting Table | Requires Cyberarm
@@ -105,6 +106,7 @@ Eye Upgrades are modules that can be installed into a cybereye that grant specia
 * Interchangeable Faceplate - Allows the user to wear different faces to change the displayed username and skin 
 * Enhanced Sweat Glands — Releases large amounts of sweat to release heat (COLD SWEAT COMPAT)
 * Metal Plating — Titanium plate skin replacement (Dyeable & Trimmable)
+* EMP Threading - Provides a 3 second grace period from EMP 
 * Mana Assimilator - Absorbs mana to generate energy | Stacks up to 3x (IRON'S SPELLS & SPELLBOOKS COMPAT)
 
 ### MUSCLE UPGRADES
@@ -134,6 +136,8 @@ Wetware is the biological equivalent to Cyberware, granting new abilities, but w
 * Webshooting Arms & Intestines - Allows the user to ensnare prey with webbing | Replaces Arms or Intestines
 * Spider Eyes - Grants the user spider vision | Replaces Eyeballs
 * Blastema Infused Skeleton - Grants regeneration to users, working better with fewer cybernetics, but any more than 8 implants prevents regeneration | Replaces Skeleton
+* Gooey Musculature - Negates small falls and greatly negates mace damage | Replaces Muscle 
+* Electrocyte Tissue - Releases an electric burst on all nearby creatures when attacked, with a 2 minute cooldown | Replaces Muscle
 
 ***
 
