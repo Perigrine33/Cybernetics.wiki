@@ -9,7 +9,7 @@ If you hadn't already figured it out, cyberware is the basis of this mod. With i
 * Left Cyberleg — Cybernetic Left Leg (Dyeable & Trimmable) (Can be plated with Gold, Copper, and Iron)
 * Right Cyberarm — Cybernetic Right Arm (Dyeable & Trimmable) (Can be plated with Gold, Copper, and Iron)
 * Left Cyberarm — Cybernetic Left Arm (Dyeable & Trimmable) (Can be plated with Gold, Copper, and Iron)
-* Cybereyes — Cybernetic eyes (Dyeable & Trimmable)
+* Cybereyes — Cybernetic eyes (Dyeable)
 * Linear Frame — Cybernetic skeleton
 
 ### EYE UPGRADES
