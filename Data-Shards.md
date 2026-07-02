@@ -20,7 +20,7 @@ These can be installed in Chipware Slots, found in the player's inventory when C
 ***
 
 * Biochip - Downloads the user's consciousness when installed for 28 consecutive in game days. This can be used to install a Cerebral Processing Unit. 
-* Infolog - Allows the user to write, like a digital Book & Quill. 
+* Infolog - Allows the user to write, like a digital Book & Quill. Requires Chipware Slots to use. (DYEABLE) 
 
 *** 
 
