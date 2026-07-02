@@ -17,8 +17,10 @@ Keep in mind that if you install cyberware without fulfilling the energy require
 
 ***
 
-### HUMANITY: 
-All cyberware has a humanity consumption value. Your humanity is the stat that defines how much cyberware your body can tolerate before rejecting. Cyberware Rejection appears as a few distinct symptoms: Nausea, dizziness, general fatigue and weakness, and body pains that increase in severity. There are two main ways to combat Cyberware Rejection. The first is to ease up on the cyberware. If that simply won't cut it for you, you can use Neuropozyne to temporarily mitigate the effects. 
+### HUMANITY/DATA INTEGRITY: 
+All cyberware has a Humanity consumption value. Your Humanity is the stat that defines how much cyberware your body can tolerate before rejecting. Cyberware Rejection appears as a few distinct symptoms: Nausea, dizziness, general fatigue and weakness, and body pains that increase in severity. There are two main ways to combat Cyberware Rejection. The first is to ease up on the cyberware. If that simply won't cut it for you, you can use Neuropozyne to temporarily mitigate the effects. 
+
+(WIP: NOT UPDATED YET) However, to completely avoid the need for constant dosing and implant management, you can install a Cerebral Processing Unit. This allows you to completely abandon your Humanity, changing the value to Data Integrity. Being a digital consciousness has some minor issues though. It turns out that housing a human mind on an OS is pretty caustic for the OS. In the span of a week, your digital mind can chip away at it's own code, degrading it, abstracting it, and eventually driving you to Rejection. To fix this, users can enter a sleep mode, where Integrity Restoration Subroutines can be executed, repairing damaged code, and reverting users to a stable state. A fair price to be able to cram as many implants as you want. 
 
 ***
 
