@@ -18,12 +18,12 @@ There are 10 Full Body Replacement Models to choose from, each with their own fo
 * The Eclipse Model - This model focuses on speed and stealth. Silent and fast, a great combo for sneak attacks. 
 > [![eclipse.webp](https://i.postimg.cc/vTmrQsf8/eclipse.webp)](https://postimg.cc/G8Z8Q6X6)
 
-> [![Eclipse-Set.jpg](https://i.postimg.cc/wjqFPT6W/Eclipse-Set.jpg)](https://postimg.cc/svLpGzGS)
+> [![Eclipse-Set.png](https://i.postimg.cc/HkH9Mw8Z/Eclipse-Set.png)](https://postimg.cc/QH47GWb1)
 
 * The Spyder Model - This model focuses on stealth and mobility. Ninjas need the best of the best. This is that. 
 > [![spyder.webp](https://i.postimg.cc/wMBX6pLg/spyder.webp)](https://postimg.cc/S2w2rHgv)
 
-> [![Spyder-Set.png](https://i.postimg.cc/vmwkcdMt/Spyder-Set.png)](https://postimg.cc/zyp0c6yy)
+> [![Spyder-Set.png](https://i.postimg.cc/CxYs8Gnr/Spyder-Set.png)](https://postimg.cc/Tp7bMW9n)
 
 * The Dymond Model - This model focuses on mining. Mining trips have never been easier, or more fun! 
 > [![dymond.webp](https://i.postimg.cc/Rh07MBKZ/dymond.webp)](https://postimg.cc/cgVgmPFp)
