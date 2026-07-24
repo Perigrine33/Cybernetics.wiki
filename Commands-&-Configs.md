@@ -16,7 +16,7 @@ Creates and displays a list of the player's cybernetics.
 
 ***
 
-### CONFIGS: 
+# CONFIGS: 
 
 > **BASE_HUMANITY** - `Default: 100`  |  Allows for custom max humanity values between 50-1000
 
