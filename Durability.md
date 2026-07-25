@@ -62,7 +62,7 @@ This group includes:
 * Right leg
 * Left leg
 
-For most damage types, one random component from this group takes the full durability damage.
+For most damage types, one random component from this group is selected to take the full durability damage.
 
 ### External and Structural Components
 
@@ -73,7 +73,7 @@ This group includes:
 * Muscles
 * Bones
 
-For most damage types, one random component from this group takes half durability damage.
+For most damage types, one random component from this group is selected to take half durability damage.
 
 ### Internal Components
 
@@ -84,13 +84,39 @@ This group includes:
 * Lungs
 * Internal organs
 
-For most damage types, one random component from this group takes one-quarter durability damage.
+For most damage types, one random component from this group is selected to take one-quarter durability damage.
 
-A single hit can therefore damage up to three components:
+A single hit can therefore select up to three components:
 
 * One limb
 * One external or structural component
 * One internal component
+
+If a group contains no eligible components, no durability damage is applied to that group.
+
+---
+
+## Damage Avoidance
+
+Default biological organs always take durability damage when selected.
+
+Implants, wetware, batteries, and cybernetic limbs have a one-in-three chance to avoid durability damage from most non-explosion damage sources.
+
+This avoidance chance is rolled separately for each selected component.
+
+For example, a single attack may select:
+
+* One cybernetic arm
+* One skin implant
+* One biological heart
+
+The arm and skin implant each have their own one-in-three chance to avoid durability damage.
+
+The biological heart does not receive an avoidance roll and always takes durability damage when selected.
+
+This does not mean that every default organ is damaged on every hit. Only one component is selected from each applicable group.
+
+Explosion damage does not use this normal avoidance rule.
 
 ---
 
@@ -98,18 +124,20 @@ A single hit can therefore damage up to three components:
 
 The following damage sources can damage installed components:
 
-| Damage Source                   | Effect                                     |
-| ------------------------------- | ------------------------------------------ |
-| Melee attacks                   | Damages random components from each group  |
-| Projectiles                     | Damages random components from each group  |
-| Falling                         | Damages random components from each group  |
-| Fire                            | Damages random components from each group  |
-| Drowning                        | Damages random components from each group  |
-| Magic or armor-bypassing damage | Damages random components from each group  |
-| Other damage                    | Uses the normal random damage distribution |
-| Explosions                      | Damages every installed component          |
+| Damage Source                   | Effect                                                      |
+| ------------------------------- | ----------------------------------------------------------- |
+| Melee attacks                   | Selects random components from each group                   |
+| Projectiles                     | Selects random components from each group                   |
+| Falling                         | Selects random components from each group                   |
+| Fire                            | Selects random components from each group                   |
+| Drowning                        | Selects random components from each group                   |
+| Magic or armor-bypassing damage | Selects random components from each group                   |
+| Other damage                    | Uses the normal random damage distribution                  |
+| Explosions                      | Damages every installed component unless completely blocked |
 
-Most damage types currently use the same distribution. Individual implants may have special weaknesses or resistances.
+Most non-explosion damage types currently use the same basic distribution.
+
+Individual implants may have special weaknesses, resistances, or additional protective effects.
 
 ---
 
@@ -121,13 +149,44 @@ Instead of selecting random components, explosions damage every installed compon
 
 | Component Group                    | Explosion Damage |
 | ---------------------------------- | ---------------: |
-| Limbs                              |    Normal damage |
+| Limbs                              |      100% damage |
 | Internal components                |       75% damage |
 | External and structural components |      125% damage |
 
-Biological internal components take additional explosion damage.
+The normal one-in-three avoidance chance for implants does not apply to explosion damage.
+
+Unless protected by Ballistic Gel, every eligible installed component takes explosion durability damage.
+
+Biological internal components may receive additional explosion damage.
 
 This makes explosions especially dangerous to organs, skin, muscles, bones, and exposed implants.
+
+---
+
+## Ballistic Gel
+
+Ballistic Gel is a muscle-slot implant designed to insulate the body against explosions.
+
+While functional, Ballistic Gel provides:
+
+* +5 Armor Toughness
+* A one-in-three chance to prevent all cyberware durability damage from an explosion
+
+When Ballistic Gel successfully blocks an explosion:
+
+* No installed organ loses durability
+* No installed implant loses durability
+* No cybernetic limb loses durability
+* No battery loses durability
+* Ballistic Gel itself does not lose durability from that explosion
+
+The player may still take normal health damage from the explosion.
+
+Ballistic Gel does not reduce the amount of durability damage from a successful explosion. It either blocks all component durability damage or allows the explosion to affect components normally.
+
+Ballistic Gel only protects against explosion durability damage. It does not affect durability damage from melee attacks, projectiles, falling, fire, drowning, magic, or other damage sources.
+
+Broken Ballistic Gel does not provide explosion protection.
 
 ---
 
@@ -143,7 +202,9 @@ Biological components are generally more resistant to ordinary damage than mecha
 
 Internal organs such as the brain, heart, lungs, and liver take much less durability damage from normal attacks.
 
-However, biological components are especially vulnerable to explosions.
+Default biological organs always take durability damage when selected and do not receive the normal one-in-three implant avoidance chance.
+
+Biological components may be especially vulnerable to explosions.
 
 ---
 
@@ -153,6 +214,8 @@ Wetware is biological or partially biological cyberware.
 
 Wetware generally takes less physical durability damage than mechanical cyberware.
 
+Unlike default biological organs, wetware is considered an implant and receives the normal one-in-three chance to avoid non-explosion durability damage.
+
 Wetware is not damaged by:
 
 * EMP effects
@@ -160,6 +223,29 @@ Wetware is not damaged by:
 * Supplying energy
 
 Wetware can be restored using biological healing methods.
+
+---
+
+## Cybernetic Implants
+
+Mechanical and electronic cyberware receives a one-in-three chance to avoid durability damage whenever it is selected by a non-explosion hit.
+
+This includes:
+
+* Cybernetic limbs
+* Brain implants
+* Eye implants
+* Heart implants
+* Lung implants
+* Organ implants
+* Muscle implants
+* Bone implants
+* Skin implants
+* Batteries
+
+The avoidance chance is independent for each selected component.
+
+Explosions ignore this normal avoidance chance unless Ballistic Gel blocks the explosion entirely.
 
 ---
 
@@ -185,6 +271,16 @@ By default:
 | EMP exposure           | 10 durability per second |
 
 Some batteries may have stronger EMP weaknesses.
+
+The normal one-in-three physical-damage avoidance chance does not apply to:
+
+* Energy degradation
+* Passive aging
+* EMP degradation
+
+It only applies when the battery is selected by ordinary incoming physical or environmental damage.
+
+Ballistic Gel can prevent battery durability damage caused by explosions.
 
 ---
 
@@ -305,6 +401,8 @@ Broken components:
 * Stop providing active and passive abilities
 
 Repairing a component above zero durability makes it functional again.
+
+A broken protective implant, such as Ballistic Gel, does not provide its protective effect.
 
 ---
 
