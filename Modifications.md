@@ -166,52 +166,26 @@ Select an implant below to jump to its full description.
 
 # WETWARE LIST
 
-## EYE WETWARE
-
 * [Guardian Eye](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#guardian-eye)
 * [Spider Eyes](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#spider-eyes)
 * [Warden Antlers](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#warden-antlers)
-
-## ARM WETWARE
-
 * [Webshooting Left Arm](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#webshooting-left-arm)
 * [Webshooting Right Arm](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#webshooting-right-arm)
-
-## BONE WETWARE
-
 * [Blastema Infused Skeleton](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#blastema-infused-skeleton)
-
-## HEART WETWARE
-
 * [Sculk Heart](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculk-heart)
-
-## LUNG WETWARE
-
 * [Dragon Lungs](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#dragon-lungs)
 * [Waterbreathing Lungs](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#waterbreathing-lungs)
 * [Sculk Lungs](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculk-lungs)
 * [Aerostatic Gyrobladder](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#aerostatic-gyrobladder)
-
-## INTERNAL ORGAN WETWARE
-
 * [Tactical Ink Sac](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#tactical-ink-sac)
 * [Grassfed Stomach](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#grassfed-stomach)
 * [Webshooting Intestines](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#webshooting-intestines)
-
-## SKIN WETWARE
-
 * [Polar Bear Fat](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#polar-bear-fat)
 * [Polar Bear Fur](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#polar-bear-fur)
 * [Ender Dragon Skin](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#ender-dragon-skin)
-
-## MUSCLE WETWARE
-
 * [Ravager Tendons](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#ravager-tendons)
 * [Gooey Musculature](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#gooey-musculature)
 * [Electrocyte Tissue](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#electrocyte-tissue)
-
-## SCULKED BODY PARTS
-
 * [Sculk Brain](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculked-body-conversion)
 * [Sculk Liver](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculked-body-conversion)
 * [Sculk Intestines](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculked-body-conversion)
