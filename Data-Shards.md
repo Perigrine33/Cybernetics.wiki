@@ -1,6 +1,6 @@
 Data Shards are portable storage devices capable of holding programs, learned skills, written documents, consciousness data, and executable games.
 
-Most Data Shards can be recovered from Mineshafts and, less commonly, Trial Chambers. Blank Infologs and Biochips are exceptions and can be crafted directly.
+Most Data Shards can be recovered from Abandoned Laboratories, Mineshafts and, less commonly, Trial Chambers. Blank Infologs and Biochips are exceptions and can be crafted directly.
 
 Data Shards can be accessed in two primary ways:
 
