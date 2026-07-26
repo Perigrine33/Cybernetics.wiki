@@ -1279,7 +1279,7 @@ Provides biological insulation against low temperatures without replacing the us
 
 # SCULKED BODY CONVERSION
 
-Several Sculk body parts can also be transplanted as a coordinated biological conversion:
+Several Sculk body parts can be acquired as a coordinated biological conversion. To get these, install a Sculk Heart until you get the Sculked Effect. This effect is incurable, and only clears on death. It will slowly infect your body with sculk over time. You can either fight it by replacing your parts as they turn, or by going Total Borg. 
 
 * Sculk Brain
 * Sculk Liver
