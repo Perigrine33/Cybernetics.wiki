@@ -6,6 +6,8 @@ An FBC is not a single implant. Each model is activated automatically when every
 
 You do not need to activate an FBC manually.
 
+To get an in depth look at buffs, humanity cost, and energy requirements, find the FBC Tutorial Shard in game (see [Data Shards](https://github.com/Perigrine33/Create-Cybernetics/wiki/Data-Shards)). 
+
 ## CUSTOMIZING AN FBC
 
 FBC sets are minimum requirements rather than fixed loadouts. Additional cyberware can still be installed in any remaining compatible slots.
