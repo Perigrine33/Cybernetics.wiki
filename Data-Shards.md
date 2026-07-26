@@ -5,7 +5,7 @@ Most Data Shards can be recovered from Abandoned Laboratories, Mineshafts and, l
 Data Shards can be accessed in two primary ways:
 
 * **Chipware Slots:** Some shards can be installed directly into the user's brain using the Chipware Slots implant.
-* **Computer Systems:** Compatible shards can be inserted into a PC Tower and accessed through a powered Computer.
+* **Computer Systems:** Compatible shards can be inserted into a PC Tower and accessed through a powered Computer placed above it.
 
 Not every shard works in both systems. Skill Shards and Biochips only function in Chipware Slots, while Game Shards can only be used through a Computer.
 
