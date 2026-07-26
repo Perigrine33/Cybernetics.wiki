@@ -16,17 +16,6 @@ A Ripper will request payment in Emeralds before performing a procedure. Althoug
 
 Trading with the Ripper improves Trustworthiness and reduces the risk of theft.
 
-## WHAT TO EXPECT
-
-A Ripper Clinic may provide access to:
-
-* A resident Ripper
-* A Surgery Table
-* Cyberware trading
-* Paid implant installation and removal
-* Early access to surgery before building a Robosurgeon
-* Clinic-related loot and supplies
-
 ## BIOMES
 
 Ripper Clinics can generate in:
@@ -48,26 +37,6 @@ Ripper Clinics can generate in:
 These structures were once used by powerful corporations to develop cyberware, artificial organs, weapons, medical systems, and other experimental technologies. Their original personnel are long gone, but much of the infrastructure remains buried underground.
 
 Laboratories are assembled from multiple rooms and corridors, so their size and layout can vary significantly between structures. Some may be relatively compact, while others form large networks of offices, research chambers, storage areas, and industrial sections.
-
-## WHAT TO EXPECT
-
-Abandoned Laboratories may contain:
-
-* Tutorial Data Shards
-* Lore Data Shards
-* Scavenged cyberware
-* Cyberware components
-* Old-world machinery
-* Research rooms
-* Offices and storage areas
-* Environmental storytelling
-* Hidden details and secrets
-
-Tutorial Shards explain gameplay systems such as surgery, Robosurgeons, Full Body Conversions, Cyberdecks, and other Cybernetics mechanics.
-
-Lore Shards contain recovered fragments from the old world, including advertisements, medical reports, news articles, personal logs, research notes, and incomplete communications.
-
-Cyberware recovered from these structures is often scavenged and may be damaged or less valuable when deconstructed than newly manufactured implants.
 
 ## GENERATION
 
@@ -136,15 +105,6 @@ Server settings may restrict tattoos to:
 * Operator uploads
 * Player uploads requiring approval
 * Automatically approved player uploads
-
-## WHAT TO EXPECT
-
-A Tattooist Hut contains:
-
-* A resident TatHog
-* Access to the tattoo selection interface
-* Cosmetic tattoo services
-* A relatively safe location compared with surrounding cyberpig territory
 
 ## BIOMES
 
