@@ -1,87 +1,528 @@
 [![cybernetics-logo.png](https://i.postimg.cc/wv2DxdLY/cybernetics-logo.png)](https://postimg.cc/Q9BFSwff)
 
-***
+---
 
-# GETTING STARTED:
-1. Craft an Engineering Table. This will be the basis for your revolution. With this you can craft and disassemble all cyberware. 
-2. Find a Ripper Clinic. In this building you will find a Surgery Table and a Ripper who will install your cyberware for you. Be wary though, if his Trustworthiness is too low, he might steal an implant from you instead of installing it. To increase his Trustworthiness, show him how profitable you are by trading with him. 
-3. Find a Netherite Quantum Processor. You can get this from Nether Fortresses, Bastions, and even Ominous Vaults. This will allow you to build the Robosurgeon, a thinking machine capable of installing cybernetic implants into your body. Open the GUI to configure your cybernetic build. 
-4. Craft a Surgery Chamber. Put the Robosurgeon on top of it and you'll be able to install cyberware by walking in and closing the door behind you. 
+# CYBERNETICS
 
-***
+**Cybernetics** is an augmentation mod centered around replacing, upgrading, and rebuilding the player's body.
 
-# UNDERSTANDING THE BASICS: 
-### ENERGY:
-Almost all of the cyberware has an energy requirement. To power your cyberware, you need an energy generator (cyberware that GENERATES energy rather than consuming it). To store that energy for later use, you'll need to install some batteries. There are three kinds: Internal Battery (can hold 500 energy each), Dense Battery (can hold 5000 energy, but can only be charged by standing on the Charging Block), and Marrow Battery (can hold 250 energy each). 
-Keep in mind that if you install cyberware without fulfilling the energy requirement, you could be stuck, unable to use your cyberware. 
+Cyberware can grant new abilities, improve physical performance, generate and store energy, replace vital organs, unlock integrated tools and weapons, and eventually convert the user into a fully artificial body.
 
-***
+Augmentation comes with consequences. Cyberware consumes Humanity, active implants require energy, damaged organs can malfunction, and careless surgery can be fatal.
 
-### HUMANITY/DATA INTEGRITY: 
-All cyberware has a Humanity consumption value. Your Humanity is the stat that defines how much cyberware your body can tolerate before rejecting. Cyberware Rejection appears as a few distinct symptoms: Nausea, dizziness, general fatigue and weakness, and body pains that increase in severity. There are two main ways to combat Cyberware Rejection. The first is to ease up on the cyberware. If that simply won't cut it for you, you can use Neuropozyne to temporarily mitigate the effects. 
+Choose your implants carefully. Maintain your body. Chrome responsibly.
 
-(WIP: NOT UPDATED YET) However, to completely avoid the need for constant dosing and implant management, you can install a Cerebral Processing Unit. This allows you to completely abandon your Humanity, changing the value to Data Integrity. Being a digital consciousness has some minor issues though. It turns out that housing a human mind on an OS is pretty caustic for the OS. In the span of a week, your digital mind can chip away at it's own code, degrading it, abstracting it, and eventually driving you to Rejection. To fix this, users can enter a sleep mode, where Integrity Restoration Subroutines can be executed, repairing damaged code, and reverting users to a stable state. A fair price to be able to cram as many implants as you want. 
+---
 
-***
+# GETTING STARTED
 
-### CRAFTING BLOCKS: 
-* ENGINEERING TABLE - Allows the user to craft Cyberware. 
-* GRAFTING TABLE - Allows the user to graft together biological components to make Wetware Upgrades. 
+## 1. BUILD AN ENGINEERING TABLE
 
-***
+The **Engineering Table** is the foundation of cyberware manufacturing.
 
-### SURGERY: 
-* SURGERY TABLE - A bed that allows a nearby Ripper or player to install your cybernetics. To open the UI, right click the table. To lay on the table, shift-right click the table. To let a Ripper perform surgery on you, pay him emeralds in his Payment UI. To perform surgery on another player while they are on the table, shift-right click them to begin the surgery minigame. To view/change another players implants, right click the table while they are on it. 
-* SURGERY CHAMBER + ROBOSURGEON - A chamber with a robotic surgeon that can install your implants cleanly and efficiently without the need for a morally questionable player or Ripper. Just right click the Robosurgeon to open the UI, mark your implants for install/removal, and then enter the chamber, closing the door behind you. Be sure to wait for the "ding" sound before opening the chamber again to avoid interrupting your surgery. 
+It is used to craft implants, components, cybernetic body parts, and other advanced equipment. It can also deconstruct cyberware into reusable components.
 
-***
+Freshly manufactured and scavenged cyberware produce different deconstruction results. Scavenged implants are generally less valuable and may already be damaged.
 
-# COMMANDS: 
-> `/cybernetics keepCyberware <true/false>`
-Allows the player to temporarily activate/deactivate the keepCyberware gamerule. It will stay active until the session ends. 
+## 2. FIND A RIPPER CLINIC
 
-> `/cybernetics implants install @s <item>` 
-Allows the player to install cybernetics without a Surgery Setup. 
+Ripper Clinics contain a **Surgery Table** and a resident **Ripper**.
 
-> `/cybernetics implants remove @s <item>` 
-Allows the player to uninstall cybernetics without a Surgery Setup. 
+Rippers are neutral cybernetic surgeons who will install and remove implants in exchange for Emeralds. They are skilled, but not necessarily trustworthy.
 
-> `/cybernetics implants clear @s` 
-Allows the player to clear all cybernetics and revert to default organs. 
+A Ripper with low Trustworthiness may steal one of your implants during surgery instead of completing the procedure correctly.
 
-> `/cybernetics implants list @s` 
-Creates and displays a list of the player's cybernetics. 
+Trade with a Ripper before relying on their services. Demonstrating that you are a profitable customer improves your relationship and reduces the risk of theft.
 
+## 3. RECOVER A NETHERITE QUANTUM PROCESSOR
 
+A **Netherite Quantum Processor** is a rare component required to construct a Robosurgeon.
 
+It can be recovered from locations such as:
 
+* Nether Fortresses
+* Bastions
+* Ominous Vaults
 
-***
+The processor allows the Robosurgeon to evaluate implant layouts and perform automated surgical procedures.
 
-### CONFIGS: 
+## 4. BUILD A ROBOSURGEON
 
-> **Base Humanity Value** - `Default: 100`  |  Allows for custom max humanity values between 50-1000
+The **Robosurgeon** provides an automated alternative to Ripper surgery.
 
-> **Keep Cyberware On Death** - `Default: False`  |  Allows players to retain cyberware on death when enabled 
+Open its interface to select implants for installation, removal, or replacement. Changes are marked before surgery begins, allowing the user to prepare an entire procedure in advance.
 
-> **Scale Surgery Damage** - `Default: False`  |  Makes surgery damage scale with implant/removal count when enabled (this can kill you) 
+The Robosurgeon must be powered and installed directly above a Surgery Chamber.
 
-> **Epilepsy Mode** - `Default: False`  |  Disables anything that might cause an epileptic siezure 
+## 5. BUILD A SURGERY CHAMBER
 
-> **Tattoo Upload Mode** - `Default: ANY_PLAYER_AUTO_APPROVE`  |  Determines how tattoo uploads are handled 
-* `SERVER_FILES_ONLY = Only PNGs manually placed in the server tattoo folder are available.`
-* `OP_ONLY_AUTO_APPROVE = Only operators may upload tattoos, and uploads are immediately approved.`
-* `ANY_PLAYER_PENDING_APPROVAL = Any player may upload tattoos, but uploads must be approved by an admin before appearing.`
-* `ANY_PLAYER_AUTO_APPROVE = Any player may upload tattoos, and uploads are immediately approved. Not recommended for public servers.`
+Place a **Surgery Chamber** directly beneath the Robosurgeon.
 
-> **Engineering Table Deconstruction Rolls**  |  Determines what items are returned by the Engineering Table Deconstructor for fresh cyberware
+After configuring the procedure:
 
-> **Engineering Table Scavenged Deconstruction Rolls**  |  Determines what items are returned by the Engineering Table Deconstructor for scavenged cyberware
+1. Enter the Surgery Chamber.
+2. Close the doors.
+3. Remain inside while the Robosurgeon operates.
+4. Wait for the completion sound before opening the chamber.
 
-> **Entity Slot Rolls**  |  Determines the likelihood of cyberentities spawning with items in specific slot types 
+Opening the doors before the procedure finishes cancels the surgery.
 
-> **Entity Cyberware Rolls**  |  Determines what cyberware cyberentities can spawn with, and the likelihood as well 
+---
 
-***
+# UNDERSTANDING CYBERWARE
 
-### FAQ: 
+Cyberware is divided into body slots based on where each implant is installed:
+
+* Brain
+* Eyes
+* Heart
+* Lungs
+* Internal Organs
+* Bone
+* Skin
+* Muscle
+* Right Arm
+* Left Arm
+* Right Leg
+* Left Leg
+
+Some implants enhance an existing organ. Others replace it completely.
+
+An implant may also require:
+
+* A specific biological organ
+* A compatible cybernetic replacement
+* Another supporting implant
+* An available slot
+* Sufficient Humanity or Data Integrity
+* A stable energy supply
+* A compatibility mod
+
+Removing a required organ or support implant may disable dependent cyberware.
+
+See the [Modifications](Modifications) page for the complete implant list and detailed descriptions.
+
+---
+
+# ENERGY
+
+Most active cyberware requires energy.
+
+Implants draw from the user's internal cyberware energy network. Generators produce energy, while batteries store excess energy for later use.
+
+A functional loadout generally requires both.
+
+## ENERGY GENERATORS
+
+Generators convert movement, sunlight, metabolism, fuel, magical energy, or other resources into cyberware energy.
+
+Examples include:
+
+* Arterial Turbine
+* Cardiovascular Coupler
+* Diamond Waferstack
+* Dualistic Converter
+* Heat Engine
+* Metabolic Converter
+* Piezoelectric Energy Generator
+* SolarSkin
+
+Different generators have different requirements. For example, SolarSkin requires sunlight, the Heat Engine requires fuel, and the Metabolic Converter requires biological intestines.
+
+## ENERGY STORAGE
+
+Batteries store generated energy so implants can continue functioning when generation is unavailable or insufficient.
+
+### Internal Battery
+
+Stores **500 energy** per implant.
+
+Multiple Internal Batteries can be installed to increase total capacity.
+
+### Dense Battery
+
+Stores **5,000 energy**.
+
+Dense Batteries are charged externally by standing on a powered Charging Block.
+
+### Marrow Battery
+
+Stores **250 energy** per implant.
+
+Marrow Batteries are installed in the Bone slot and can be stacked.
+
+## RUNNING OUT OF ENERGY
+
+When the energy supply is too low, powered implants may deactivate or fail to perform their abilities.
+
+This can be especially dangerous when relying on cyberware for:
+
+* Movement
+* Breathing
+* Combat
+* Vision
+* Integrated weapons
+* Emergency protection
+* Organ support
+
+Do not install a heavily powered loadout without sufficient generation and storage.
+
+---
+
+# HUMANITY
+
+Humanity represents the user's remaining psychological and biological tolerance for cybernetic augmentation.
+
+Every cyberware implant has a Humanity cost. Installing cyberware reduces the user's available Humanity, while removing implants restores the Humanity associated with those implants.
+
+The default maximum Humanity is **100**, although server configuration can change this value.
+
+## CYBERPSYCHOSIS
+
+When Humanity falls below 25%, the user begins to experience Cyberpsychosis.
+
+Symptoms become more severe as Humanity decreases and may include:
+
+* Visual disturbances
+* Auditory disturbances
+* Nausea
+* Weakness
+* Slowness
+* Physical pain
+* Loss of control
+* Cyberpsychotic fugue states
+
+Falling below zero is particularly dangerous. The further Humanity drops into negative values, the more severe and frequent the symptoms become.
+
+## RESTORING HUMANITY
+
+Humanity can be restored by:
+
+* Removing cyberware
+* Using Neuropozyne
+
+**Neuropozyne** is a psychoactive immunosuppressant that restores Humanity and temporarily suppresses Cyberpsychosis.
+
+It is brewed using Datura Flowers, which can be obtained through archaeology or Sniffers.
+
+Neuropozyne treats the symptoms of excessive augmentation, but continued dependence may require repeated dosing.
+
+---
+
+# DATA INTEGRITY
+
+Installing a **Cerebral Processing Unit** replaces the user's biological brain and changes Humanity into **Data Integrity**.
+
+Data Integrity allows the user to install cyberware without paying additional Humanity costs. However, it introduces a different form of maintenance.
+
+The user's digital consciousness gradually damages and destabilizes its own stored data while awake.
+
+Without regular maintenance, Data Integrity declines over time.
+
+## RESTORING DATA INTEGRITY
+
+Sleeping initiates the CPU's Integrity Restoration process.
+
+Remain asleep for approximately five seconds to fully restore Data Integrity.
+
+A complete restoration performs a system-wide reset and repairs damaged mind files.
+
+## DATA INTEGRITY FAILURE
+
+Like Humanity, Data Integrity begins causing Cyberpsychosis when it falls below 25%.
+
+Failing to sleep for an extended period eventually results in:
+
+* Visual and auditory corruption
+* System instability
+* Physical debuffs
+* Cyberpsychosis
+* Fugue states
+* Potentially fatal mental degradation
+
+A Cerebral Processing Unit removes the Humanity limitations of augmentation, but replaces them with the need for regular sleep and system maintenance.
+
+## PREPARING A SAFE CPU
+
+A Cerebral Processing Unit must contain a compatible copy of the user's consciousness.
+
+To prepare one safely:
+
+1. Craft a Biochip.
+2. Install it into Chipware Slots.
+3. Leave it installed for 28 consecutive in-game days.
+4. Allow it to complete an engram of your consciousness.
+5. Use the completed Biochip when finishing the Cerebral Processing Unit.
+
+Removing the Biochip before recording finishes resets its progress.
+
+Installing an incomplete CPU, or one without a compatible engram, is fatal.
+
+---
+
+# DURABILITY AND BODY MAINTENANCE
+
+When cyberware durability is enabled, installed organs and implants can take damage.
+
+Incoming physical damage may also damage installed body components. Batteries experience additional wear through charging, discharging, passive aging, and EMP exposure.
+
+## BIOLOGICAL COMPONENTS
+
+Biological organs and Wetware can recover durability through:
+
+* Eating
+* Regeneration effects
+* Biological repair at a Grafting Table
+
+Repeated healing through food causes **Natural Repair Fatigue**, reducing the effectiveness of further food-based repair until the body recovers.
+
+## CYBERNETIC COMPONENTS
+
+Mechanical implants must be repaired using suitable materials or repair systems.
+
+Cyberlimb repair materials include:
+
+* Titanium Sheets
+* Titanium Ingots
+* Plating Components
+
+Batteries use their own compatible repair materials.
+
+## CRITICAL ORGAN DAMAGE
+
+Critically damaged organs and organ replacements can cause severe symptoms, including:
+
+* Blindness
+* Weakness
+* Slowness
+* Nausea
+* Poison
+* Reduced saturation
+* Extended negative effects
+
+Ignoring damaged critical organs can be fatal.
+
+---
+
+# CRAFTING AND PROCESSING
+
+## ENGINEERING TABLE
+
+The Engineering Table is used to manufacture cyberware and cybernetic components.
+
+It also contains a Deconstructor capable of breaking implants down into reusable materials.
+
+Fresh and scavenged cyberware have separate deconstruction pools.
+
+## GRAFTING TABLE
+
+The Grafting Table is used to create and repair **Wetware**.
+
+Wetware consists of biological implants and engineered organs. These modifications generally do not require cyberware energy, but usually have higher Humanity costs.
+
+The Grafting Table can also restore biological durability using compatible organic materials.
+
+---
+
+# SURGERY
+
+Cyberware cannot normally be installed directly from the inventory. It must be implanted through surgery.
+
+There are two primary surgery systems.
+
+## SURGERY TABLE
+
+The Surgery Table allows a Ripper or another player to operate on a patient.
+
+### Using the Surgery Table
+
+* **Right-click** the table to open its implant interface.
+* **Shift-right-click** the table to lie on it.
+* Mark implants for installation, removal, or replacement.
+
+### RIPPER SURGERY
+
+A nearby Ripper can perform the procedure after the patient pays the requested Emerald cost.
+
+Rippers may steal implants from patients they consider unprofitable. Trading with them improves Trustworthiness.
+
+### PLAYER SURGERY
+
+Another player can perform the operation manually.
+
+While the patient is lying on the table, the surgeon can shift-right-click to begin the Surgery Minigame.
+
+The surgeon must successfully hit the displayed surgical marks. Failure causes additional damage and can kill the patient.
+
+A Ripper Claw or the Kildare Full Body Conversion improves the surgeon's success margins.
+
+## SURGERY CHAMBER AND ROBOSURGEON
+
+The Robosurgeon performs surgery automatically.
+
+To use it:
+
+1. Place the Robosurgeon directly above a Surgery Chamber.
+2. Supply the Robosurgeon with power.
+3. Open the Robosurgeon interface.
+4. Mark implants for installation, removal, or replacement.
+5. Enter the chamber.
+6. Close the doors.
+7. Wait for the completion sound.
+
+The Robosurgeon does not require another player or Ripper and performs procedures without the Surgery Minigame.
+
+---
+
+# WETWARE
+
+Wetware is the biological counterpart to cyberware.
+
+Instead of using mechanical hardware, Wetware uses transplanted organs, engineered tissue, and modified creature parts to grant new abilities.
+
+Wetware generally:
+
+* Does not require cyberware energy
+* Has a larger Humanity cost
+* Uses biological durability
+* Can be repaired through food, regeneration, or the Grafting Table
+* May replace major body parts
+
+Wetware can support biological builds, hybrid bodies, or complete biological conversions.
+
+See the [Modifications](Modifications) page for the complete Wetware list.
+
+---
+
+# FULL BODY CONVERSIONS
+
+Full Body Conversions are recognized implant sets built for specific roles.
+
+Completing every required implant in a set automatically activates that model and grants additional attributes beyond the normal effects of its components.
+
+Available models include builds focused on:
+
+* General enhancement
+* Strength
+* Combat
+* Stealth
+* Mobility
+* Mining
+* Aquatic survival
+* Flight
+* Space travel
+* Surgery
+* Magic
+
+Additional implants can be installed without disabling a model, provided none of its required components are removed or replaced.
+
+See the [Full Body Conversions](Full-Body-Conversions) page for required sets and model details.
+
+---
+
+# DATA SHARDS
+
+Data Shards store recorded skills, documents, programs, consciousness data, and games.
+
+Different shard types have different requirements:
+
+* Skill Shards provide passive abilities through Chipware Slots.
+* Biochips record consciousness data.
+* Infologs store writable documents.
+* Tutorial Shards contain old-world instructions.
+* Lore Shards contain recovered records and fragments.
+* Game Shards run through powered Computers.
+
+See the [Data Shards](Data-Shards) page for complete usage instructions.
+
+---
+
+# CYBERNETIC MOBS
+
+The world contains hostile, neutral, and passive cybernetic entities.
+
+These include:
+
+* Cyberzombies
+* Cyberskeletons
+* Smashers
+* Rippers
+* HogBoys
+* Punklins
+* Pigstroms
+* TatHogs
+
+Cybernetic entities may generate with different installed implants, affecting their abilities, appearance, durability, and potential drops.
+
+See the [Mobs](Mobs) page for detailed behavior and spawn information.
+
+---
+
+# IMPORTANT CONTROLS
+
+Many cyberware systems use configurable keybinds.
+
+After installing an active implant, check:
+
+> **Options → Controls → Key Binds**
+
+Relevant controls may include:
+
+* Implant activation
+* Toggle wheel
+* Cyberdeck selection
+* Quickhack deployment
+* Internal inventory access
+* Chipware Slots
+* Infologs
+* Navigation Database
+* HUD layout
+* Cybereye appearance
+
+Keybinds may conflict with other mods and should be reassigned when necessary.
+
+---
+
+# FAQ
+
+## WHY IS MY CYBERWARE NOT WORKING?
+
+Check whether:
+
+* The implant is enabled.
+* The implant has enough energy.
+* Its required organ or support implant is installed.
+* It has sufficient durability.
+* Its keybind is assigned correctly.
+* A conflicting implant is installed.
+* The required compatibility mod is loaded.
+
+## WHY DID MY FULL BODY CONVERSION DEACTIVATE?
+
+One or more required implants were removed, replaced, disabled, or damaged beyond functionality.
+
+Restore the complete required set to reactivate the model.
+
+## WHY AM I EXPERIENCING CYBERPSYCHOSIS?
+
+Your Humanity or Data Integrity has fallen below 25%.
+
+Remove implants, administer Neuropozyne, or sleep to restore Data Integrity, depending on your body type.
+
+## WHY DID THE RIPPER STEAL MY IMPLANT?
+
+The Ripper's Trustworthiness was too low.
+
+Trade with the Ripper before undergoing surgery to establish yourself as a profitable customer.
+
+## WHY DID THE ROBOSURGEON STOP?
+
+The procedure may have been interrupted because:
+
+* The Surgery Chamber doors were opened early.
+* The Robosurgeon lost power.
+* The player left the chamber.
+* An implant requirement was not met.
+* The selected implant could not be installed in its marked slot.
+
+Reconfigure the procedure and try again after correcting the issue.
