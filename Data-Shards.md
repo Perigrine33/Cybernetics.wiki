@@ -1,13 +1,13 @@
-Data Shards are portable storage devices capable of holding programs, learned skills, written documents, consciousness data, and executable games.
+Data Shards are portable storage devices capable of holding programs, learned skills, written documents, navigation records, consciousness data, and executable games.
 
-Most Data Shards can be recovered from Abandoned Laboratories, Mineshafts and, less commonly, Trial Chambers. Blank Infologs and Biochips are exceptions and can be crafted directly.
+Most Data Shards can be recovered from Abandoned Laboratories, Mineshafts and, less commonly, Trial Chambers. Blank Infologs, Biochips, and Navigation Shards are exceptions and can be crafted directly.
 
 Data Shards can be accessed in two primary ways:
 
 * **Chipware Slots:** Some shards can be installed directly into the user's brain using the Chipware Slots implant.
 * **Computer Systems:** Compatible shards can be inserted into a PC Tower and accessed through a powered Computer placed above it.
 
-Not every shard works in both systems. Skill Shards and Biochips only function in Chipware Slots, while Game Shards can only be used through a Computer.
+Not every shard works in both systems. Skill Shards, Biochips, and Navigation Shards only function in Chipware Slots, while Game Shards can only be used through a Computer.
 
 ---
 
@@ -55,6 +55,46 @@ Installing a Skill Shard in a PC Tower does not provide its passive bonus.
 
 * **Black Shard — STEALTH OPS**
   Downloads special-operations movement training, increasing crouching speed and allowing the user to sprint while crouched.
+
+---
+
+# NAVIGATION SHARD
+
+A Navigation Shard is a portable navigation database used alongside the **Navigation Chip** implant.
+
+When a blank Navigation Shard is inserted into Chipware Slots, it automatically initializes and creates a new navigation network. The shard then begins downloading the user's existing navigation data, including explored terrain, imported maps, banners, and explorer-map destinations.
+
+Navigation data is added to the shard's network rather than replacing information already stored within it.
+
+## LINKING NAVIGATION SHARDS
+
+Navigation Shards can be duplicated and linked through a Crafting Table.
+
+Crafting an initialized Navigation Shard together with a blank Navigation Shard produces two shards connected to the same navigation network.
+
+Both linked shards contain access to the same shared map. When different players install linked copies, each player's navigation data is added to the network and distributed to the other linked users.
+
+Newly explored terrain, imported maps, banners, and explorer-map destinations are synchronized while the linked shards are installed.
+
+## MERGING NAVIGATION NETWORKS
+
+Two initialized Navigation Shards can also be crafted together.
+
+Doing so merges both navigation networks into one combined network and produces two linked Navigation Shards. Terrain and waypoints from both networks are preserved and added together.
+
+Existing copies connected to either original network are redirected to the merged network when they are next used.
+
+## LINKED PLAYER TRACKING
+
+Players using Navigation Shards connected to the same network can see one another on their navigation displays.
+
+Linked players are shown with their usernames and remain visible even across extremely large distances. This tracking is not limited by the normal nearby-entity range of the minimap.
+
+Players are only plotted directly when they are in the same dimension. A player in another dimension is not displayed at misleading Overworld coordinates.
+
+The Navigation Shard does not provide a map by itself. A functioning Navigation Chip must also be installed for its shared map and player-tracking functions to operate.
+
+Navigation Shards only function while installed in Chipware Slots.
 
 ---
 
@@ -158,7 +198,7 @@ The following shard types can be accessed through a Computer:
 * Lore Shards
 * Game Shards
 
-Skill Shards and Biochips may be stored in a PC Tower, but their specialized functions only operate while they are installed in Chipware Slots.
+Skill Shards, Biochips, and Navigation Shards may be stored in a PC Tower, but their specialized functions only operate while they are installed in Chipware Slots.
 
 ---
 
