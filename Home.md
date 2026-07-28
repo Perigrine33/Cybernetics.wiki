@@ -515,6 +515,14 @@ The Ripper's Trustworthiness was too low.
 
 Trade with the Ripper before undergoing surgery to establish yourself as a profitable customer.
 
+## IS THERE A WAY TO INSTANTLY FILL OUT THE BIOCHIP?
+
+There is, but only in Creative mode.
+
+Use this command: 
+`/give @s createcybernetics:data_shard_biochip[minecraft:custom_data={"cc_biochip_progress":671990L}]`
+And then put the chip in Chipware Slots to autocomplete it. 
+
 ## WHY DID THE ROBOSURGEON STOP?
 
 The procedure may have been interrupted because:
