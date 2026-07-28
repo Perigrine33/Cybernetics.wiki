@@ -51,4 +51,4 @@ and switch between models using the interactive viewer.
 
 </div>
 
-(Loadout Builder App Built By K King)
+(Loadout Builder App made by K King)
