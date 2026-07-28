@@ -1059,7 +1059,7 @@ When the user is struck, the implant turns them to face the attacker, helping th
 
 Installs shock-absorbing gel throughout the muscle system.
 
-Ballistic Gel reduces the force transferred by impacts and projectiles, providing additional protection against high-energy physical damage.
+Ballistic Gel reduces the force transferred by impacts, projectiles, and explosions, providing additional protection against high-energy physical damage.
 
 ---
 
