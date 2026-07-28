@@ -34,3 +34,19 @@ Plan to install enough generators, batteries, and other energy-supporting cyberw
 
 ---
 
+<div align="center">
+
+<h2>Interactive FBC Loadout Viewer</h2>
+
+<p>
+Explore each Full Body Conversion, inspect required implants, view quantities,
+and switch between models using the interactive viewer.
+</p>
+
+<p>
+<a href="https://perigrine33.github.io/Create-Cybernetics/fbc-loadouts/">
+<strong>Open the Interactive FBC Loadout Viewer</strong>
+</a>
+</p>
+
+</div>
