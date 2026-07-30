@@ -44,7 +44,7 @@ and switch between models using the interactive viewer.
 </p>
 
 <p>
-<a href="https://perigrine33.github.io/Create-Cybernetics/fbc-loadouts/">
+<a href="https://perigrine33.github.io/Cybernetics/fbc-loadouts/">
 <strong>Open the Interactive FBC Loadout Viewer</strong>
 </a>
 </p>
