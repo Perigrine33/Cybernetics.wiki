@@ -489,7 +489,7 @@ Keybinds may conflict with other mods and should be reassigned when necessary.
 
 Check whether:
 
-* The implant is enabled.
+* The implant is enabled. Press C to open the toggle wheel. 
 * The implant has enough energy.
 * Its required organ or support implant is installed.
 * It has sufficient durability.
@@ -527,10 +527,10 @@ And then put the chip in Chipware Slots to autocomplete it.
 
 The procedure may have been interrupted because:
 
-* The Surgery Chamber doors were opened early.
-* The Robosurgeon lost power.
+* The Surgery Chamber doors were opened early. Wait for the ding. 
+* The Robosurgeon lost power. 
 * The player left the chamber.
-* An implant requirement was not met.
+* An implant requirement was not met. 
 * The selected implant could not be installed in its marked slot.
 
 Reconfigure the procedure and try again after correcting the issue.
