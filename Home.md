@@ -177,9 +177,9 @@ Every cyberware implant has a Humanity cost. Installing cyberware reduces the us
 
 The default maximum Humanity is **100**, although server configuration can change this value.
 
-## CYBERPSYCHOSIS
+## CYBERWARE REJECTION/CYBERPSYCHOSIS
 
-When Humanity falls below 25%, the user begins to experience Cyberpsychosis.
+When Humanity falls below 25%, the user begins to experience Cyberpsychosis, also known as "Cyberware Rejection".
 
 Symptoms become more severe as Humanity decreases and may include:
 
@@ -201,7 +201,7 @@ Humanity can be restored by:
 * Removing cyberware
 * Using Neuropozyne
 
-**Neuropozyne** is a psychoactive immunosuppressant that restores Humanity and temporarily suppresses Cyberpsychosis.
+**Neuropozyne** is a psychoactive immunosuppressant that temporarily restores 25 Humanity per dose and suppresses Cyberpsychosis.
 
 It is brewed using Datura Flowers, which can be obtained through archaeology or Sniffers.
 
@@ -236,7 +236,7 @@ Failing to sleep for an extended period eventually results in:
 * Visual and auditory corruption
 * System instability
 * Physical debuffs
-* Cyberpsychosis
+* Cyberware Rejection/Cyberpsychosis
 * Fugue states
 * Potentially fatal mental degradation
 
@@ -503,11 +503,11 @@ One or more required implants were removed, replaced, disabled, or damaged beyon
 
 Restore the complete required set to reactivate the model.
 
-## WHY AM I EXPERIENCING CYBERPSYCHOSIS?
+## WHY AM I EXPERIENCING CYBERWARE REJECTION (CYBERPSYCHOSIS)?
 
 Your Humanity or Data Integrity has fallen below 25%.
 
-Remove implants, administer Neuropozyne, or sleep to restore Data Integrity, depending on your body type.
+Remove implants, or administer Neuropozyne to restore your humanity before you fall off the deep end (or sleep to restore Data Integrity, depending on your build).
 
 ## WHY DID THE RIPPER STEAL MY IMPLANT?
 
