@@ -5,7 +5,23 @@ Dyed cyberlimbs change the visible color of installed cyberarms and cyberlegs. T
 
 Metal Plating can also be dyed. While it can be worn outside of a Full Body Conversion, its dyed appearance is primarily intended for FBCs, where it determines the coloration of the converted body.
 
-Cybereyes support both **Primary** and **Secondary** dye channels. These colors are applied to the eye pixels configured in the Cybereye Configuration menu. When used with a Full Body Conversion, cybereye coloration can also affect the illuminated highlights used by the FBC.
+Some implants support both **Primary** and **Secondary** dye channels, including cybereyes and cyberlimbs. These colors are applied to the eye pixels configured in the Cybereye Configuration menu. When used with a Full Body Conversion, cybereye coloration can also affect the illuminated highlights used by the FBC.
+
+To utilize dual dye channels, place the cyberware in the center of the crafting grid, and the dye(s) on either side (primary dye channel is the left side, secondary is the right side). 
+
+Dual Dye Channel Example:
+
+> 1 = Acceptable Primary Dye Slots (Can fill multiple at once to customize color)
+>
+> 2 = Acceptable Secondary Dye Slots (Can fill multiple at once to customize color)
+>
+> X = Acceptable Cyberware Slots (Can only fill one slot)
+
+`1 X 2`
+
+`1 X 2`
+
+`1 X 2`
 
 Monovision and Multioptics can also be dyed, with their illuminated portions using the selected dye color.
 
