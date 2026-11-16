@@ -156,7 +156,7 @@ This is intended for diagnosing energy generation, storage, transfer, and consum
 
 # CONFIGURATION
 
-The Cybernetics server config controls Humanity, death behavior, surgery, durability, tattoo uploads, cybernetic entity spawning, deconstruction results, and generated entity cyberware.
+The Cybernetics server config controls Humanity, death behavior, surgery, machine power requirements, durability, tattoo uploads, cybernetic entity spawning, deconstruction results, and generated entity cyberware.
 
 Config values are loaded when the server starts and can also be reapplied when the config is reloaded.
 
@@ -187,6 +187,20 @@ Controls whether installed cyberware is retained after death.
 * `false` — Cyberware follows the mod's normal death and recovery behavior.
 
 The `/cybernetics keepCyberware` command can temporarily override the loaded value without changing the config file.
+
+---
+
+## MACHINE POWER MODE
+
+> **Config key:** `useForgeEnergy`
+> **Default:** `false`
+
+Determines whether Cybernetics machines using the Conditional Block Power system operate using Forge Energy (FE) or redstone signals.
+
+- `false` — Machines operate using redstone signals. This is the default behavior.
+- `true` — Machines require Forge Energy (FE) instead of redstone signals.
+
+This setting applies to all Cybernetics blocks using the Conditional Block Power system, regardless of which other mods are installed. The amount of FE required depends on the individual machine.
 
 ---
 
