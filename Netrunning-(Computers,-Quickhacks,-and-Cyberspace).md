@@ -393,6 +393,31 @@ A Server Tower that you simply construct yourself is not necessarily a valid Cyb
 
 ---
 
+## Powering Server Towers
+
+When FE power is enabled in the mod configuration, Server Towers require a continuous supply of energy to remain operational (otherwise, by default, it requires a redstone signal). A Server Tower is intended to represent a large rack of active server hardware, so it consumes substantially more energy than a normal Computer.
+
+A Server Tower requires **2,000 FE/t** to remain powered. This is a continuous requirement. If the tower can no longer supply that amount each tick, it will stop being operational and will eject any players active within it's Cyberspace, at least until sufficient power is restored.
+
+The tower also contains an internal energy buffer of **1,000,000 FE**. This buffer allows the tower to continue running temporarily if external generation is interrupted. At the normal 2,000 FE/t operating cost, a fully charged Server Tower can run for a little over **1 minute** without receiving any additional energy.
+
+The Server Tower can receive up to **20,000 FE/t** from connected energy sources. This means powerful generators or batteries can recharge the tower's internal storage much faster than the tower consumes it.
+
+### Recommended Power Setup
+
+You do not need to build a full-scale power plant at every Server Tower. The intended setup is something portable or relatively small that can provide at least **2,000 FE/t continuously**. Depending on the FE mod you are using, this could mean:
+
+- One moderate-tier generator.
+- Several smaller generators working together.
+- A sufficiently powerful rechargeable battery or energy cell.
+- A compact generator and fuel supply brought specifically for a Netrunning expedition.
+
+A power source that produces exactly 2,000 FE/t can keep the tower running, but it will not significantly recharge the internal buffer while the tower is active. Supplying more than 2,000 FE/t allows the excess power to recharge the internal storage.
+
+Because Server Towers are intended to be explored in remote locations, bringing a reliable portable energy solution is recommended before attempting a longer Cyberspace run. If the tower loses power while you are attempting to jack in, the connection cannot be completed. Losing the required infrastructure while already connected to Cyberspace can also result in an emergency ejection, depending on the circumstances.
+
+---
+
 ## Requirements to Jack In
 
 Before attempting to enter Cyberspace, you need:
