@@ -9,7 +9,7 @@ Some implants support both **Primary** and **Secondary** dye channels, including
 
 To utilize dual dye channels, place the cyberware in the center of the crafting grid, and the dye(s) on either side (primary dye channel is the left side, secondary is the right side). 
 
-Dual Dye Channel Example:
+Dual Dye Channel Crafting Grid Layout Example:
 
 > 1 = Acceptable Primary Dye Slots (Can fill multiple at once to customize color)
 >
