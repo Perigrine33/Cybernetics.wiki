@@ -1,3 +1,5 @@
+(WIP: Not yet released)
+
 ## 1. Create the datapack
 
 In your world's `datapacks` folder, create a folder named `example_cyberware`. For a
