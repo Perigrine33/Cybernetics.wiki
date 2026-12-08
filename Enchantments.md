@@ -12,6 +12,14 @@ Place a single eligible implant in an enchanting table to enchant it before inst
 | Protection (VANILLA) | IV | Limb and skin implants | Reduces eligible incoming damage by 4% per level. Installed implants contribute to the same vanilla Protection cap as armor. |
 | Efficiency (VANILLA) | V | Implants with continuous power draw | Reduces ongoing energy costs by 7% per level, up to 35%. |
 | Mending (VANILLA) | I | All cyberware | XP orbs can repair damaged installed implants. Implants share the repair pool with equipped gear and restore two durability per XP spent. |
+| Sharpness (VANILLA) | V | Mantis Blades | Adds melee damage against any target. |
+| Smite (VANILLA) | V | Mantis Blades | Adds melee damage against undead mobs. |
+| Bane of Arthropods (VANILLA) | V | Mantis Blades | Adds melee damage and applies Slowness to arthropods. |
+| Knockback (VANILLA) | II | Mantis Blades | Pushes targets farther away. |
+| Fire Aspect (VANILLA) | II | Mantis Blades | Sets targets on fire. |
+| Looting (VANILLA) | III | Mantis Blades | Improves eligible mob drops from blade kills. |
+| Sweeping Edge (VANILLA) | III | Mantis Blades | Enables sweeping attacks under vanilla sweep conditions and increases sweep damage with each level. |
+| Curse of Vanishing (VANILLA) | I | Mantis Blades | Prevents the blade from dropping when death would normally drop installed cyberware. |
 | Overamp | III | Dense Battery | Shortens charging time by 10% per level when the charger can supply enough power. Incompatible with Ion Recurrence. |
 | Ion Recurrence | I | Cyberware batteries | Raises maximum battery durability by 50%. Its bonus adds to Unbreaking. Incompatible with Overamp. |
 | Acceleration | I | Implants with cooldowns | Shortens implant cooldowns by 30%. Examples include the Sandevistan, Cyberdeck, and arm cannons. |
