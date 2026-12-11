@@ -133,17 +133,7 @@ Save this generator as `trickle_generator.json` in the same folder.
 
 With all three implants installed, the generator supplies 5 energy per tick and Glow Eyes draws 2. With room in the battery and no other drain, the remaining 3 goes into storage.
 
-## 6. Load and try it
-
-Enable the resource pack under **Options → Resource Packs**. Reopen the world or restart the dedicated server after adding or editing definitions. With cheats enabled or operator permissions, run these commands in-game, then install the implants through surgery.
-
-```mcfunction
-/cybernetics give_custom @s example_project:glow_eyes
-/cybernetics give_custom @s example_project:reserve_cell
-/cybernetics give_custom @s example_project:trickle_generator
-```
-
-Each stack stores a copy of its definition. Give yourself a fresh stack after changing the datapack, and replace an already installed copy to try the new behavior.
+***
 
 ## Custom datashards
 
