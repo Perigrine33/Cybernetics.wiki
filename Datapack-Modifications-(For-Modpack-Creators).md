@@ -1,83 +1,54 @@
 (WIP: Not yet released)
 
-# Adding Custom Cyberware:
+Cybernetics lets you add implants using JSON on Minecraft 1.21.1. The datapack defines the implant and how it behaves. A resource pack supplies its inventory icon and any overlay drawn on the player. Use the mod ID `createcybernetics` in the file paths and resource references shown below.
 
-## Create the datapack
+## 1. Set up the folders
 
-In your world's `datapacks` folder, create a folder named `example_cyberware`. For a
-singleplayer world, find it at `saves/<world>/datapacks/` in your Minecraft instance.
-On a dedicated server, use the active world's `datapacks` folder.
+Create an `example_project` folder under the world's `datapacks` directory. Create a second `example_project` folder under the client's `resourcepacks` directory for the visuals.
 
-Save this as `example_cyberware/pack.mcmeta`.
+```text
+<world>/datapacks/example_project/
+├── pack.mcmeta
+└── data/example_project/createcybernetics/
+    └── cyberware/
+        ├── glow_eyes.json
+        ├── reserve_cell.json
+        └── trickle_generator.json
+
+resourcepacks/example_project/
+├── pack.mcmeta
+└── assets/
+    ├── createcybernetics/models/item/custom_cyberware.json
+    └── example_project/
+        ├── models/item/glow_eyes.json
+        ├── textures/item/glow_eyes.png
+        └── textures/entity/overlay/glow_eyes.png
+```
+
+Use this `pack.mcmeta` in the datapack folder.
 
 ```json
 {
   "pack": {
     "pack_format": 48,
-    "description": "Example implants"
+    "description": "example_project cyberware"
   }
 }
 ```
+## 2. Define an implant
 
-## Define an implant
-
-Inside `example_cyberware`, save the following as
-`data/example/createcybernetics/cyberware/sprint_assist.json`.
-The namespace `example` and filename `sprint_assist.json` give the implant the ID
-`example:sprint_assist`.
+Save this as `data/example_project/createcybernetics/cyberware/glow_eyes.json`. The namespace and filename give it the ID `example_project:glow_eyes`.
 
 ```json
 {
-  "name": "Sprint Assist",
-  "slot": "rleg",
+  "name": "Glow Eyes",
+  "slot": "eyes",
   "humanity_cost": 4,
-  "attribute_modifiers": [
-    {
-      "attribute": "minecraft:generic.movement_speed",
-      "amount": 0.1,
-      "operation": "add_multiplied_total"
-    }
-  ],
-  "skin_overlay": {
-    "texture": "example:textures/entity/cyberware/sprint_assist.png",
-    "slim_texture": "example:textures/entity/cyberware/sprint_assist_slim.png"
-  }
-}
-```
-
-## Definition fields
-
-- **Name and slot.** `name` is required. Use `slot` for one slot or `slots` for a list
-  of slots. Each copy installs into one of the listed slot groups.
-  Supported slots are `brain`, `eyes`, `heart`,
-  `lungs`, `organs`, `rarm`, `larm`, `rleg`, `lleg`, `muscle`, `bone`, and `skin`.
-  Each ID can be installed once per slot group.
-- **Humanity cost.** `humanity_cost` defaults to zero and accepts integers from 0 to 1,000.
-- **Attribute modifiers.** Each entry in the optional `attribute_modifiers` list takes an
-  attribute ID, an amount, and an operation. Use `add_value` for a flat change,
-  `add_multiplied_base` for a fraction of the base value, or `add_multiplied_total` to
-  multiply the resulting value by one plus the amount. Attributes the wearer lacks are skipped.
-- **Energy use.** Set `energy_per_tick` to the amount the implant draws from the
-  player's cyberware power system each tick. The default is zero. Attribute bonuses
-  pause when there isn't enough power and resume when it returns.
-- **Organ replacements.** List the organs this implant can replace in
-  `organ_replacements`. Each listed organ must belong to a supported slot, with at
-  most one replacement per slot group. Use the same names as the slot groups, with
-  `liver` or `intestines` for the shared `organs` group. In surgery, place it over
-  the matching organ or its original position if the organ is missing. The implant
-  replaces only the organ in the slot group where that copy is installed. Its organ
-  function continues during a power outage while the implant is intact.
-
-For example, this prosthesis fits either leg, replaces the leg where it is installed,
-and uses 2 energy per tick for its speed bonus.
-
-```json
-{
-  "name": "Powered Prosthetic Leg",
-  "slots": ["rleg", "lleg"],
-  "organ_replacements": ["rleg", "lleg"],
   "energy_per_tick": 2,
-  "humanity_cost": 6,
+  "custom_model_data": 41001,
+  "skin_overlay": {
+    "texture": "example_project:textures/entity/overlay/glow_eyes.png"
+  },
   "attribute_modifiers": [
     {
       "attribute": "minecraft:generic.movement_speed",
@@ -88,72 +59,102 @@ and uses 2 energy per tick for its speed bonus.
 }
 ```
 
-## Add a skin overlay
+`name` is the in-game display name. Use `slot` for one eligible surgery slot or `slots` for a list such as `["rarm", "larm"]`. Valid slots are `brain`, `eyes`, `heart`, `lungs`, `organs`, `rarm`, `larm`, `rleg`, `lleg`, `muscle`, `bone`, and `skin`. The example installs as an eye upgrade. Add `"organ_replacements": ["eyes"]` if it should replace the eyes during surgery.
 
-Create a companion resource pack in your Minecraft instance's `resourcepacks` folder.
-Save this as `pack.mcmeta` at the root of that pack and enable it in Minecraft.
+Glow Eyes draws 2 energy per tick while installed and grants a 5% movement speed bonus when powered. The overlay, item model, humanity cost, attribute modifiers, and energy fields are optional.
+
+## 3. Draw the skin overlay
+
+Draw a transparent 64×64 PNG using the Minecraft player skin layout. Paint the eyes where they appear on the face and leave the rest transparent. Save the PNG as `assets/example_project/textures/entity/overlay/glow_eyes.png` in the resource pack. The `skin_overlay.texture` path includes both `textures/` and `.png`.
+
+For different art on slim player models, add a `slim_texture` key inside `skin_overlay` with the full path to a second PNG. Slim models use the main texture when that second texture is omitted or missing.
+
+## 4. Set the inventory icon
+
+Save a transparent PNG for the icon, usually 16×16 pixels, at `assets/example_project/textures/item/glow_eyes.png`. Create `assets/example_project/models/item/glow_eyes.json` with this content.
 
 ```json
 {
-  "pack": {
-    "pack_format": 34,
-    "description": "Example overlays"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "example_project:item/glow_eyes"
   }
 }
 ```
 
-Put transparent 64 × 64 PNGs on the standard Minecraft player skin layout in a
-resource pack. For this example, place `sprint_assist.png` and optionally
-`sprint_assist_slim.png` under `assets/example/textures/entity/cyberware/`.
-The `texture` field supplies the wide model texture and doubles as the fallback
-for slim models when `slim_texture` is omitted. You can omit the entire
-`skin_overlay` field for implants without an overlay.
-
-Anyone who should see the overlay needs the resource pack enabled. A server can
-distribute it as its server resource pack.
-
-## Distribute implants through recipes or loot
-
-To distribute implants through ordinary recipes, use `createcybernetics:custom_cyberware`
-as the result item and set its `createcybernetics:custom_cyberware` component to an object
-with `id` and `definition` fields. The latter contains the same JSON object shown above.
-Loot tables can set the same component using Minecraft's `set_components` loot function.
-
-
-***
-
-
-# Adding Custom Data Shards/Infologs: 
-
-Create a lore datashard with a datapack in Cybernetics for Minecraft 1.21.1. The shard opens in the Infolog reader and its text is read-only.
-
-## Create the datapack
-
-In your world's `datapacks` folder, create a folder named `example_datashards`. In singleplayer, the folder is at `saves/<world>/datapacks/` in your Minecraft instance. On a server, use the active world's `datapacks` folder.
-
-Save this as `example_datashards/pack.mcmeta`.
+Create `assets/createcybernetics/models/item/custom_cyberware.json` to map the definition's `custom_model_data` value to this model. Keep the mod's default texture in the model so implants without an override still have an icon.
 
 ```json
 {
-  "pack": {
-    "pack_format": 48,
-    "description": "Example datashards"
-  }
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "createcybernetics:item/eyeupgradebase"
+  },
+  "overrides": [
+    {
+      "predicate": { "custom_model_data": 41001 },
+      "model": "example_project:item/glow_eyes"
+    }
+  ]
 }
 ```
 
-## Define a shard
+For more icons, assign each item a unique positive model number and list the overrides in ascending order. If multiple resource packs supply this same base model, merge their entries into the higher-priority pack.
 
-Inside `example_datashards`, save this as `data/example/createcybernetics/datashard/field_notes.json`.
+## 5. Pick an energy role
+
+Use at most one positive energy field per implant. Each field accepts whole numbers up to 1,000,000. Omit all three fields for an implant with no energy role. A value of `0` also leaves that role inactive.
+
+| Role | Field | What it does when installed |
+| --- | --- | --- |
+| Battery | `energy_capacity` | Adds storage to the player's shared cyberware energy pool. |
+| Generator | `energy_generated_per_tick` | Supplies energy each tick. Surplus can charge installed batteries. |
+| Consumer | `energy_per_tick` | Draws energy each tick. Its attribute modifiers require power. |
+
+Save this battery as `reserve_cell.json` next to `glow_eyes.json`.
 
 ```json
 {
-  "title": "Field Notes",
-  "text": "The clinic closed at midnight.\nThe lights stayed on.",
-  "color": "#FF8800"
+  "name": "Reserve Cell",
+  "slot": "bone",
+  "energy_capacity": 10000
 }
 ```
 
-- `title` is the name shown on the item. Use a nonblank title up to 32 characters long.
-- `text` is the body of the Infolog. Use `\n` for a line break. The limit is 20,000 characters.
-- `color` is optional and uses hexadecimal `#RRGGBB` format. Omit it to use the standard lore-shard black (`#303030`). Recommended to leave it default for lore shards for consistency. 
+Save this generator as `trickle_generator.json` in the same folder.
+
+```json
+{
+  "name": "Trickle Generator",
+  "slot": "muscle",
+  "energy_generated_per_tick": 5
+}
+```
+
+With all three implants installed, the generator supplies 5 energy per tick and Glow Eyes draws 2. With room in the battery and no other drain, the remaining 3 goes into storage.
+
+## 6. Load and try it
+
+Enable the resource pack under **Options → Resource Packs**. Reopen the world or restart the dedicated server after adding or editing definitions. With cheats enabled or operator permissions, run these commands in-game, then install the implants through surgery.
+
+```mcfunction
+/cybernetics give_custom @s example_project:glow_eyes
+/cybernetics give_custom @s example_project:reserve_cell
+/cybernetics give_custom @s example_project:trickle_generator
+```
+
+Each stack stores a copy of its definition. Give yourself a fresh stack after changing the datapack, and replace an already installed copy to try the new behavior.
+
+## Custom datashards
+
+The same datapack can also define readable infolog shards. Save this example as `data/example_project/createcybernetics/datashard/install_notes.json`.
+
+```json
+{
+  "title": "Installation Notes",
+  "text": "Install the Reserve Cell before charging it.\nGlow Eyes draws 2 energy per tick.",
+  "color": "#49D6C7"
+}
+```
+
+`title` and `text` are required. `color` is optional and uses `#RRGGBB` format. Give yourself the shard with `/cybernetics give_datashard @s example_project:install_notes`.
