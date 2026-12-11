@@ -1,5 +1,7 @@
 (WIP: Not yet released)
 
+# Custom cyberware datapacks
+
 Cybernetics lets you add implants using JSON on Minecraft 1.21.1. The datapack defines the implant and how it behaves. A resource pack supplies its inventory icon and any overlay drawn on the player. Use the mod ID `createcybernetics` in the file paths and resource references shown below.
 
 ## 1. Set up the folders
@@ -9,11 +11,13 @@ Create an `example_project` folder under the world's `datapacks` directory. Crea
 ```text
 <world>/datapacks/example_project/
 ├── pack.mcmeta
-└── data/example_project/createcybernetics/
-    └── cyberware/
-        ├── glow_eyes.json
-        ├── reserve_cell.json
-        └── trickle_generator.json
+└── data/example_project/
+    ├── createcybernetics/cyberware/
+    │   ├── glow_eyes.json
+    │   ├── reserve_cell.json
+    │   └── trickle_generator.json
+    └── recipe/
+        └── reserve_cell.json
 
 resourcepacks/example_project/
 ├── pack.mcmeta
@@ -35,6 +39,9 @@ Use this `pack.mcmeta` in the datapack folder.
   }
 }
 ```
+
+Copy it into the resource pack folder and change `pack_format` to `34`. Both formats apply to Minecraft 1.21.1. [Minecraft Java Edition pack format notes](https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21)
+
 ## 2. Define an implant
 
 Save this as `data/example_project/createcybernetics/cyberware/glow_eyes.json`. The namespace and filename give it the ID `example_project:glow_eyes`.
@@ -133,7 +140,40 @@ Save this generator as `trickle_generator.json` in the same folder.
 
 With all three implants installed, the generator supplies 5 energy per tick and Glow Eyes draws 2. With room in the battery and no other drain, the remaining 3 goes into storage.
 
-***
+## 6. Add a crafting recipe
+
+Save this file as `data/example_project/recipe/reserve_cell.json` in the datapack. It lets players craft one Reserve Cell in a crafting grid using a copper ingot, redstone dust, and an iron ingot in any arrangement.
+
+```json
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:copper_ingot" },
+    { "item": "minecraft:redstone" },
+    { "item": "minecraft:iron_ingot" }
+  ],
+  "result": {
+    "id": "createcybernetics:custom_cyberware",
+    "count": 1,
+    "components": {
+      "createcybernetics:custom_cyberware": {
+        "id": "example_project:reserve_cell",
+        "definition": {
+          "name": "Reserve Cell",
+          "slot": "bone",
+          "energy_capacity": 10000
+        }
+      }
+    }
+  }
+}
+```
+
+The outer `result.id` is the registered item that carries custom implants. The inner `id` identifies the specific implant. Copy the complete implant JSON into `definition` so crafted and command-given copies behave the same. When you change the implant file, update the recipe's copy too.
+
+If you adapt this recipe for Glow Eyes, copy its full definition and add `"minecraft:custom_model_data": 41001` directly under `result.components`, alongside the `createcybernetics:custom_cyberware` component. The crafting recipe needs that component to select the inventory icon.
+
+Reopen the world or restart the server, then put the three ingredients in a crafting grid to check the result. With cheats enabled, you can also unlock the recipe book entry using `/recipe give @s example_project:reserve_cell`.
 
 ## Custom datashards
 
@@ -148,3 +188,4 @@ The same datapack can also define readable infolog shards. Save this example as 
 ```
 
 `title` and `text` are required. `color` is optional and uses `#RRGGBB` format. Give yourself the shard with `/cybernetics give_datashard @s example_project:install_notes`.
+
