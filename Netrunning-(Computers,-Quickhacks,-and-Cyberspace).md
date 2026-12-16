@@ -1,13 +1,11 @@
-# Netrunning
-
-Netrunning is the computer, Quickhack, and Cyberspace system in **Create: Cybernetics**. A Netrunner uses a Cyberdeck to store executable Quickhacks, download Microprograms, run Macroprograms, and enter Cyberspace through Server Towers found in Netrunner Hideouts and Data Centers.
+Netrunning is the computer, Quickhack, and Cyberspace systems. A Netrunner uses a Cyberdeck to store executable Quickhacks, download Microprograms, run Macroprograms, and enter Cyberspace through Server Towers found in Netrunner Hideouts and Data Centers.
 There are three parts of the system that work together:
 
 **Computers** are used to store data, read files, play games, chat with other computers, and most notably, compile custom Quickhacks.
 
-**Cyberspace** is entered through certain Server Towers and is where Microprograms and other Netrunner tools can be acquired and used.
+**Cyberspace** is entered through certain Server Towers found in the world and is where Microprograms and other Netrunner tools can be acquired and used.
 
-**The Cyberdeck** is the Netrunner’s implant-side computer. It stores Quickhacks, a Microprogram library, Macroprograms, Cyberspace inventory data, and provides the RAM needed to run programs.
+**The Cyberdeck** is the Netrunner’s implanted program-launching computer. It stores Quickhacks, a Microprogram library, Macroprograms, Cyberspace inventory data, and provides the RAM needed to run programs.
 
 ---
 
@@ -75,6 +73,22 @@ The most important Netrunning application is:
 This is where Microprograms are assembled into executable Quickhacks.
 
 Computers also support other software such as **ChatSpace**, Infolog files, and games. Every Computer receives its own Computer Code, which can be used by networked applications such as ChatSpace to communicate with other registered Computers.
+
+**`server-stats` — Server Statistics**
+
+Computers connected to a Server Tower also have access to the `server-stats` application. This allows a Netrunner to inspect the Cyberspace architecture associated with that Server Tower before attempting to jack in.
+
+Some particularly useful information includes:
+
+| Statistic | Meaning |
+|---|---|
+| **Defense Level** | An estimated danger rating between 1 and 5 |
+| **ICE Program** | The type of AI ICE protecting the server |
+| **Active Daemons** | The number of Daemon Anchors associated with the dungeon |
+
+The Defense Level is determined by the number of Daemon Anchors present within the dungeon and the type of ICE protecting it. Servers protected by **BLACK ICE** have the highest Defense Level.
+
+Checking a Server Tower's statistics before jacking in can help you decide which Macroprograms to bring and whether you are sufficiently equipped to explore its Cyberspace.
 
 ---
 
@@ -177,7 +191,9 @@ Targets decide which cyberware a Function attempts to affect.
 | Motor Control | 3 | Movement systems, including limbs, muscle and bone |
 | Arms | 2 | Left and right arm cyberware |
 | Legs | 2 | Left and right leg cyberware |
-| Internal Organs | 2 | Heart, lungs and other internal cyberware |
+| Internal Organs | 3 | Internal organs |
+| Heart | 2 | Heart and circulatory cyberware |
+| Lungs | 2 | Respiratory cyberware |
 | Skeleton | 2 | Bone cyberware |
 | Dermal | 2 | Skin and dermal cyberware |
 | Power System | 2 | Energy-producing or energy-storing cyberware |
@@ -200,7 +216,7 @@ Functions perform the actual attack or operation.
 | Function | RAM | Effect |
 |---|---:|---|
 | Reboot | 3 | Temporarily shuts down the selected cyberware |
-| Overclock | 3 | Forces the target hardware beyond safe operation, damaging it and interfering with input |
+| Overclock | 4 | Forces the target hardware beyond safe operation, damaging it and interfering with input |
 | Drain | 3 | Doubles energy consumption of the affected cyberware |
 | Spike | 4 | Sends a damaging signal that reduces cyberware integrity |
 | Burnout | 5 | Severely damages cyberware and can ignite the target |
@@ -208,7 +224,7 @@ Functions perform the actual attack or operation.
 | Toggle On | 2 | Enables matching cyberware that can legitimately be toggled |
 | Malfunction | 3 | Causes target-dependent hardware faults |
 | Loop | 4 | Repeatedly cycles affected cyberware on and off |
-| Ping | 1 | Scans and identifies matching installed cyberware |
+| Ping | 2 | Scans and identifies matching installed cyberware |
 | Trace | 2 | Returns more detailed information about the selected cyberware |
 | Corrupt | 5 | Corrupts affected implants and increases their Humanity penalty |
 | Purge | 3 | Removes active Quickhack effects affecting the selected cyberware |
@@ -249,7 +265,7 @@ Both `Intensity+` and `Contagion` modify that Malfunction.
 | Modifier | RAM | Effect |
 |---|---:|---|
 | Duration+ | 2 | Increases the duration of the Function |
-| Duration++ | 4 | Greatly increases the duration |
+| Duration++ | 4 | Greatly increases the duration of the Function |
 | Intensity+ | 3 | Increases Function strength |
 | Efficiency | -2 | Reduces program cost |
 | Delay | 1 | Delays Function execution |
@@ -373,6 +389,8 @@ ICE (Intrusion Countermeasures Electronics) is defensive hardware and software d
 
 When a target's ICE successfully blocks an incoming Quickhack, the attack is stopped before its program executes. The `Silent` Modifier does not bypass ICE.
 
+Within Cyberspace, ICE takes the form of powerful hostile AIs responsible for detecting and eliminating intruders within their respective Server Towers. Each AI has its own methods of defending its Cyberspace, and can interfere with a Netrunner long before they reach the AI's physical location within the dungeon.
+
 Cyberspace also contains dedicated anti-ICE tools such as the **ICEbreaker Macroprogram** for dealing with AI ICE. (WIP)
 
 ---
@@ -381,7 +399,11 @@ Cyberspace also contains dedicated anti-ICE tools such as the **ICEbreaker Macro
 
 Cyberspace is a separate digital environment accessed through Server Towers. It uses a different inventory from meatspace and is home to software, digital combat tools, Microprograms and Macroprogram mechanics.
 
-> **Development Note:** Cyberspace is still under active development. At present, its playable architecture is limited compared with the intended final system. The long-term plan is for Server Towers to generate dungeon-style Cyberspace environments made from multiple rooms and encounters. Currently, Cyberspace only exists as single rooms. 
+Each provisioned Server Tower has its own **Cyberspace dungeon**, consisting of a series of interconnected rooms containing hostile programs, Digital Gates, Data Caches, Code Fragments and Daemon Anchors.
+
+At the end of each dungeon is a powerful **AI** responsible for the server's ICE. The type of AI protecting a server determines the consequences of being detected while exploring it.
+
+Cyberspace dungeons are persistent. Returning to the same Server Tower allows you to continue exploring its existing architecture, including any changes made during previous expeditions. Multiple Netrunners connected to the same Server Tower can explore the same dungeon together.
 
 ---
 
@@ -453,11 +475,410 @@ Your stand-in body retains your appearance and cyberware, and remains vulnerable
 
 ---
 
+# Exploring Cyberspace
+
+Upon entering Cyberspace, you will find yourself within the dungeon associated with the Server Tower you used to jack in.
+
+Cyberspace dungeons consist of several interconnected rooms of varying sizes and difficulties. Some rooms contain relatively little resistance, while others contain multiple Daemon Anchors capable of producing large numbers of hostile programs simultaneously.
+
+Some of the most important blocks you will encounter include:
+
+| Block | Purpose |
+|---|---|
+| **Access Node** | Allows a Netrunner to safely jack out of Cyberspace |
+| **Digital Gate** | Restricts access to other rooms until successfully breached |
+| **Daemon Anchor** | Spawns hostile programs or the AI protecting the dungeon |
+| **Data Cache** | Contains downloadable Microprograms and usable Macroprograms |
+| **Target Code Fragment** | Drops a Target Microprogram when mined |
+| **Function Code Fragment** | Drops a Function Microprogram when mined |
+| **Modifier Code Fragment** | Drops a Modifier Microprogram when mined |
+
+The **Data Miner Macroprogram** can be used to mine blocks within Cyberspace, allowing you to collect Code Fragments and destroy Daemon Anchors.
+
+Keep in mind that exploring Cyberspace will gradually attract the attention of the AI protecting it. Even if you manage to avoid every hostile program within a dungeon, simply remaining connected for an extended period of time will increase your ICE Detection.
+
+---
+
+## Data Caches and Code Fragments
+
+**Data Caches** are storage containers found throughout Cyberspace dungeons. They can contain both Microprograms and Macroprograms, making them particularly valuable to Netrunners looking to expand their available software.
+
+**Code Fragments** are crystalline formations found throughout Cyberspace. Breaking a Code Fragment produces a Microprogram associated with that particular type of fragment.
+
+For example, breaking a **Function Code Fragment** can provide a Function such as `Reboot.mprog`, while breaking a **Modifier Code Fragment** can provide a Modifier such as `Silent.mprog`.
+
+Microprograms obtained from either source must still be downloaded into a Microprogram Development Library before they can be used to compile Quickhacks in meatspace.
+
+---
+
+# Digital Gates
+
+Digital Gates separate rooms within Cyberspace dungeons. They cannot be mined normally and must be opened by completing a **Breach Protocol**.
+
+Right-click a Digital Gate to open the Breach Protocol interface.
+
+The interface displays a grid of hexadecimal bytes, along with several possible codes that can be used to breach the gate. Each code has a different length and a corresponding effect on your ICE Detection.
+
+To complete a Breach Protocol:
+
+1. Select a byte from the top row of the grid.
+2. Select the next byte from the column containing your previous selection.
+3. Select the following byte from the row containing your previous selection.
+4. Continue alternating between columns and rows until you have entered one of the displayed codes.
+
+You cannot select the same cell more than once during a Breach Protocol.
+
+The timer begins when you select your first byte. Once started, you have **15 seconds** to complete a valid code. You can take as much time as you need to plan your route before making your first selection.
+
+Successfully entering a code removes the connected Digital Gate blocks, allowing you to proceed into the next room.
+
+---
+
+## Breach Protocol and ICE Detection
+
+The length of the code you choose determines how much attention you attract while breaching a Digital Gate.
+
+| Code Length | ICE Detection |
+|---|---:|
+| 3 Bytes | +10% |
+| 4 Bytes | +5% |
+| 5 Bytes | 0% |
+| 6 Bytes | -5% |
+| Failed Breach | +15% |
+
+Shorter codes are generally easier to complete, but increase your ICE Detection. Longer codes require more careful planning and can allow you to open a gate without attracting any additional attention.
+
+Successfully completing a **6-byte code** actually reduces your ICE Detection by 5%.
+
+Entering a sequence that can no longer complete any of the available codes, or running out of time, will cause the Breach Protocol to fail.
+
+The Breach Protocol interface displays the projected change to your ICE Detection for each available code.
+
+---
+
+# Daemon Anchors
+
+Daemon Anchors are blocks responsible for spawning hostile programs within Cyberspace. They function similarly to Mob Spawners, with several important differences.
+
+Each Daemon Anchor found within a basic room is assigned a randomly selected hostile program. Once assigned, that Daemon Anchor will continue to spawn the same type of program for the remainder of its existence.
+
+Daemon Anchors spawn enemies in **waves**. The number of enemies within each wave depends on the program assigned to the anchor.
+
+Once every program belonging to a wave has been killed, the Daemon Anchor will attempt to spawn another wave immediately.
+
+For example, a Daemon Anchor assigned to Hellhounds will spawn a pack of 3–5 Hellhounds. Killing a single Hellhound will not cause the anchor to replace it. Once the entire pack has been killed, the anchor will spawn another pack.
+
+**Destroying the Daemon Anchor prevents it from producing additional waves.** Any programs already spawned by the anchor must still be dealt with.
+
+Rooms containing multiple Daemon Anchors can become extremely dangerous, particularly when several different types of programs are working together. Destroying the anchors before eliminating every enemy in a room is often advisable.
+
+---
+
+## AI Daemon Anchors
+
+Daemon Anchors found within AI rooms are assigned to the specific AI protecting that dungeon.
+
+Unlike basic program anchors, these anchors can only maintain **one AI at a time**. If the AI is killed while its Daemon Anchor remains intact, the anchor can spawn another instance of that AI.
+
+To permanently eliminate an AI and disable the server's ICE, you must accomplish both of the following:
+
+- Destroy the AI's Daemon Anchor.
+- Kill the AI protecting the dungeon.
+
+Destroying the anchor first will prevent the AI from being replaced when killed.
+
+---
+
+# Hostile Programs
+
+Cyberspace contains several types of basic hostile programs designed to interfere with, immobilize or eliminate intruding Netrunners.
+
+Basic programs are considerably weaker than the AIs protecting Cyberspace dungeons individually, although several of them can become extremely dangerous when encountered together.
+
+| Program | Wave Size | Behavior |
+|---|---:|---|
+| **Hellhound** | 3–5 | Leaps at Netrunners and delivers fiery bites. Immune to fire |
+| **Kraken** | 1 | Lunges at Netrunners and grapples them, preventing escape |
+| **Skunk** | 3–5 | Releases clouds of RAMDrain before rapidly retreating |
+| **Scorpion** | 3–5 | Stings Netrunners, draining health and inflicting Slowness in both Cyberspace and meatspace |
+| **Wisp** | 4–7 | Small flying program that zaps Netrunners and places random equipped Macroprograms on cooldown |
+| **Raven** | 3–6 | Dive-bombs Netrunners and derezzes randomly selected active Macroprograms |
+| **Dragon** | 1 | Flying serpentine program capable of biting Netrunners and breathing a cone of fire |
+
+---
+
+## Hellhound
+
+Hellhounds are fast-moving, aggressive programs that hunt in packs. They are capable of leaping at nearby targets and setting them on fire with their bites.
+
+Hellhounds are immune to fire, making fire-based attacks ineffective against them.
+
+---
+
+## Kraken
+
+Krakens are large, tentacled programs capable of rapidly slithering across the ground and launching themselves at nearby Netrunners.
+
+Upon reaching a target, a Kraken will immediately grapple them. A grappled Netrunner can be held in place or dragged toward other hostile programs.
+
+While grappled, a Netrunner cannot use an Access Node or perform an Emergency Jackout.
+
+**The Kraken must be killed to escape its grasp.**
+
+Krakens have **100 health** and are particularly dangerous when encountered alongside programs capable of dealing significant damage.
+
+---
+
+## Skunk
+
+Skunks are small, fast-moving programs that attempt to approach Netrunners, release a cloud of **RAMDrain**, and retreat.
+
+RAMDrain has two effects:
+
+- Drains **1 RAM per second** from the affected Netrunner.
+- Reduces RAM regeneration speed by **50%**.
+
+Skunks deal little direct damage, but can severely interfere with a Netrunner's ability to execute Macroprograms during combat.
+
+---
+
+## Scorpion
+
+Scorpions are small, fast-moving programs that attempt to sting Netrunners before retreating to a safe distance. After successfully landing an attack, a Scorpion will attempt to avoid its target until the target is no longer paying attention to it.
+
+A successful sting drains health and applies Slowness to both the Netrunner and their physical body.
+
+| Location | Slowness Duration |
+|---|---:|
+| Cyberspace | 1 minute |
+| Meatspace | 3 minutes |
+
+The effects of a Scorpion sting can remain a problem even after leaving Cyberspace.
+
+---
+
+## Wisp
+
+Wisps are small flying programs that attempt to maintain their distance from Netrunners between attacks.
+
+A Wisp's zap deals a small amount of damage and places randomly selected equipped Macroprograms on cooldown, temporarily preventing them from being executed.
+
+Their small size and tendency to travel in large groups can make them particularly difficult to eliminate.
+
+---
+
+## Raven
+
+Ravens are aerial programs that patrol Cyberspace before diving toward nearby Netrunners.
+
+Their initial attack can derezz a randomly selected active Macroprogram, prematurely terminating its effects. Ravens will then attempt to peck at their target before preparing another attack.
+
+Any active Macroprogram can be affected, including armor, weapons and defensive utilities.
+
+---
+
+## Dragon
+
+Dragons are flying serpentine programs that patrol Cyberspace rooms.
+
+They are capable of biting nearby Netrunners and breathing a cone of fire at targets from a distance. Their mobility allows them to attack from above and pursue Netrunners across open rooms.
+
+---
+
+# Technomancers in Cyberspace
+
+Netrunners are not the only inhabitants of meatspace capable of accessing Cyberspace.
+
+Technomancers can occasionally jack into a Server Tower's Cyberspace while you are exploring it. A Technomancer entering an occupied dungeon can appear within Cyberspace and attempt to eliminate the Netrunners already connected to it.
+
+Unlike the basic programs found throughout a dungeon, Technomancers are independent intruders and do not originate from Daemon Anchors.
+
+Technomancers killed within Cyberspace have a separate loot table containing digital items, including Microprograms and Macroprograms.
+
+---
+
+# ICE Detection
+
+Each Cyberspace dungeon is protected by an AI responsible for detecting intruders and defending the server.
+
+While exploring a protected dungeon, an **ICE DETECTION** bar appears at the top center of your screen. This bar represents how aware the AI is of your presence within its Cyberspace.
+
+ICE Detection ranges from **0% to 100%**.
+
+Performing certain actions increases your ICE Detection, while others can reduce it.
+
+| Action | ICE Detection |
+|---|---:|
+| Killing a hostile enemy | +10% |
+| Breaking a block | +2% |
+| Remaining in a dungeon with an active AI and intact AI Daemon Anchor | +5% per minute |
+| Successfully completing a 3-byte Breach Protocol | +10% |
+| Successfully completing a 4-byte Breach Protocol | +5% |
+| Successfully completing a 5-byte Breach Protocol | 0% |
+| Successfully completing a 6-byte Breach Protocol | -5% |
+| Failing a Breach Protocol | +15% |
+| Remaining outside that dungeon | -5% per minute |
+| Maintaining an active VPN Shroud | -5% per minute |
+| Being directly targeted by the AI | Immediately reaches 100% |
+
+ICE Detection is tracked **individually for each Netrunner and each Server Tower**.
+
+For example, reaching 80% ICE Detection within one Server Tower will have no effect on your ICE Detection within another Server Tower. Similarly, two Netrunners exploring the same dungeon can have completely different ICE Detection levels.
+
+Jacking out of Cyberspace does not immediately reset your ICE Detection. Instead, detection decreases by **5% for every minute** spent outside that particular dungeon.
+
+This means a Netrunner can leave a heavily alerted server, explore another Server Tower, and return once the original AI has had sufficient time to lose track of them.
+
+---
+
+## Reaching 100% ICE Detection
+
+Upon reaching **100% ICE Detection**, the AI protecting the dungeon will begin actively interfering with the detected Netrunner.
+
+The consequences of being detected depend entirely on the type of ICE protecting that particular Server Tower. Some AIs interfere with your ability to execute Macroprograms, while others are capable of directly attacking you from elsewhere within the dungeon.
+
+These effects can occur regardless of how far away you are from the AI's room.
+
+Reducing your ICE Detection below 100% stops the AI from initiating additional detection-based attacks until you reach 100% again.
+
+Being directly targeted by the AI itself will immediately maximumize your ICE Detection, regardless of how successfully you avoided detection while exploring the rest of the dungeon.
+
+---
+
+## Avoiding ICE Detection
+
+There are several ways to minimize the amount of attention you attract while exploring Cyberspace:
+
+- Avoid unnecessary combat.
+- Avoid breaking blocks unless necessary.
+- Prioritize longer codes when completing Breach Protocols.
+- Destroy Daemon Anchors to prevent repeated waves of enemies.
+- Leave the dungeon temporarily to allow detection to decrease.
+- Execute the **VPN Shroud Macroprogram**.
+
+VPN Shroud is particularly useful when attempting to explore heavily defended servers. While active, it prevents all increases to ICE Detection, including those caused by killing enemies, breaking blocks, failed Breach Protocols, remaining connected to the server and being targeted by the AI.
+
+Additionally, VPN Shroud reduces your ICE Detection by **5% for every minute** it remains active. A complete two-minute activation can therefore reduce your detection by 10%.
+
+Detection-reducing actions, such as successfully completing a 6-byte Breach Protocol, will continue to reduce your ICE Detection while VPN Shroud is active.
+
+---
+
+## Disabling ICE Detection
+
+ICE Detection can be permanently disabled within a dungeon by destroying the AI's Daemon Anchor and killing the AI responsible for protecting the server.
+
+Destroying the AI's Daemon Anchor alone will prevent additional instances of the AI from spawning and stop the passive increase in ICE Detection. The surviving AI can still detect and attack intruders.
+
+Killing the AI while leaving its Daemon Anchor intact allows the anchor to spawn a replacement.
+
+Once both the AI and its Daemon Anchor have been eliminated, the ICE Detection bar disappears for every Netrunner connected to that dungeon. Subsequent expeditions into the same Server Tower will no longer be subject to that AI's ICE Detection.
+
+Any remaining basic programs and Daemon Anchors within the dungeon will continue to function.
+
+---
+
+# AI ICE
+
+There are currently **seven different AIs** capable of protecting Cyberspace dungeons. Each AI is associated with a particular color of ICE, which can be identified through the `server-stats` application on a Computer connected to the Server Tower.
+
+AIs are significantly more powerful than basic hostile programs and occupy dedicated rooms at the end of their respective dungeons.
+
+Each AI has its own combat abilities and a unique response to reaching 100% ICE Detection.
+
+| AI | ICE Program | Effect at 100% ICE Detection |
+|---|---|---|
+| **S810** | RED ICE | Derezzes active armor and Firewall Macroprograms |
+| **WYRM** | ORANGE ICE | Appears directly at the detected Netrunner's location |
+| **K1NG** | YELLOW ICE | Periodically induces Cyberpsychosis |
+| **ZBMB** | GREEN ICE | Drops Slowness-inducing bombs on the detected Netrunner |
+| **SRPHM** | BLUE ICE | Randomly immobilizes the detected Netrunner |
+| **SPDR** | PURPLE ICE | Launches the detected Netrunner in random directions |
+| **WTHR** | BLACK ICE | Generates sweeping lasers from nearby blocks |
+
+---
+
+## S810 — RED ICE
+
+S810 is a massive, tentacled AI that moves erratically across the ground. It is capable of grabbing and biting nearby Netrunners, as well as launching its entire body toward a target.
+
+Its unpredictable movements can make it difficult to anticipate when and where it will attack.
+
+At 100% ICE Detection, S810 immediately derezzes any active armor or Firewall Macroprograms. Attempting to execute another armor or Firewall Macroprogram while fully detected will cause it to be derezzed almost immediately.
+
+This applies to every tier of Macroprogram armor, including Administrator Access Armor.
+
+---
+
+## WYRM — ORANGE ICE
+
+WYRM is a large serpentine AI capable of burrowing through the architecture of Cyberspace.
+
+At 100% ICE Detection, WYRM will appear directly at the detected Netrunner's location, allowing it to initiate combat before the Netrunner reaches its dedicated AI room.
+
+Physical barriers within Cyberspace provide little protection against WYRM's ability to burrow.
+
+---
+
+## K1NG — YELLOW ICE
+
+K1NG is an AI capable of interfering with the mental state of intruding Netrunners.
+
+At 100% ICE Detection, K1NG will periodically inflict **Cyberpsychosis** on the detected Netrunner, temporarily interfering with their ability to control their actions.
+
+These episodes can occur while fighting other hostile programs or attempting to navigate the dungeon.
+
+---
+
+## ZBMB — GREEN ICE
+
+ZBMB is an AI that utilizes explosive attacks capable of inflicting Slowness.
+
+At 100% ICE Detection, ZBMB will periodically drop bombs directly above the detected Netrunner. These are the same Slowness-inducing bombs used during combat with ZBMB itself.
+
+Remaining stationary for extended periods of time becomes particularly dangerous while fully detected by GREEN ICE.
+
+---
+
+## SRPHM — BLUE ICE
+
+SRPHM is an AI capable of restricting a Netrunner's movement.
+
+At 100% ICE Detection, SRPHM will periodically lock the detected Netrunner in place for short periods of time. Both the duration of these immobilizations and the intervals between them are randomized.
+
+Being immobilized while attempting to escape a group of hostile programs can quickly become fatal.
+
+---
+
+## SPDR — PURPLE ICE
+
+SPDR is an AI capable of forcibly displacing intruding Netrunners.
+
+At 100% ICE Detection, SPDR will launch the detected Netrunner in random directions at unpredictable intervals.
+
+This can interrupt movement, throw Netrunners into groups of hostile programs or knock them off elevated platforms within Cyberspace.
+
+---
+
+## WTHR — BLACK ICE
+
+WTHR is the most dangerous AI currently capable of protecting a Server Tower. Servers protected by BLACK ICE are assigned a **Defense Level of 5**.
+
+WTHR is capable of attacking Netrunners with powerful sweeping lasers.
+
+At 100% ICE Detection, sweeping lasers will periodically originate from random nearby blocks within the room occupied by the detected Netrunner. These lasers can damage Netrunners caught within their path.
+
+The direction and origin of these attacks are randomized, making it difficult to remain in any one location safely.
+
+---
+
 # Leaving Cyberspace
 
 A normal jack-out is performed through an **Access Node** inside Cyberspace. Look at the Access Node and hold the jack-out control until the progress completes. A normal jack-out takes approximately **10 seconds**.
 
 When the connection closes safely, your current Cyberspace inventory is saved back into your Cyberdeck. Your Cyberspace inventory is removed from your active player inventory, and your original meatspace inventory is restored. You return to your physical body's current location and orientation, and the stand-in body disappears. If your physical body has taken damage while you were away, you return with the corresponding health.
+
+A Netrunner currently being grappled by a Kraken cannot perform a normal jack-out or an Emergency Jackout until the Kraken has been killed.
 
 ---
 
@@ -484,6 +905,10 @@ The physical Microprogram item is only the source data. Once downloaded, the imp
 Macroprograms are different from Microprograms. A **Microprogram** is a small function used to construct a Quickhack. A **Macroprogram** is a complete executable program used directly by the Netrunner while inside Cyberspace. Macroprograms are installed in the Cyberdeck's **10 Macroprogram slots**, and can only be executed while in Cyberspace. 
 
 Executing a Macroprogram can consume RAM, activate a cooldown, run for a limited duration, or temporarily materialize a digital tool or piece of equipment. Materialized Macroprogram equipment cannot simply be dropped and/or taken back into meatspace. 
+
+Macroprograms can be acquired from Data Caches found throughout Cyberspace dungeons, as well as from Technomancers killed within Cyberspace.
+
+A **Data Miner** is automatically installed when entering Cyberspace if one is missing, providing Netrunners with a means of mining Code Fragments and destroying Daemon Anchors.
 
 ---
 
@@ -524,11 +949,25 @@ Some combat Macroprograms end automatically when their attack is completed and t
 | **Advanced Armor** | 8 | Strong defensive armor with movement and offensive bonuses |
 | **Administrator Access Armor** | 12 | Highest-tier armor with very high damage resistance and major combat bonuses |
 | **Packet Sniffer** | 4 | Activates a network-information utility |
-| **VPN Shroud** | 12 | Temporarily cloaks the Netrunner |
+| **VPN Shroud** | 12 | Temporarily cloaks the Netrunner, prevents ICE Detection gains and reduces detection by 5% per minute |
 
 Armor Macroprograms temporarily replace the player's equipped armor while the program is running. Existing equipment is moved into available inventory space before the digital armor is materialized.
 
 Higher armor tiers provide increasingly strong damage reduction, with the most advanced tiers also improving movement speed and attack damage.
+
+---
+
+## VPN Shroud
+
+VPN Shroud obscures the Netrunner's network presence, hiding them from hostile system programs and rendering them invisible to other players.
+
+VPN Shroud costs **12 RAM**, remains active for **2 minutes**, and has a **4-minute cooldown**.
+
+While VPN Shroud is active, no action performed by the Netrunner will increase their ICE Detection. Additionally, their ICE Detection will decrease by 5% every minute the Macroprogram remains active.
+
+VPN Shroud can be used to safely mine Code Fragments, destroy Daemon Anchors, eliminate hostile programs or breach Digital Gates without attracting additional attention from the server's AI.
+
+Activating VPN Shroud while already at 100% ICE Detection does not immediately remove the existing detection level. The Netrunner must reduce their detection below 100% to stop additional detection-based attacks.
 
 ---
 
@@ -538,8 +977,12 @@ Macroprograms do not all behave the same way. Some are instant, some remain acti
 
 For example, temporary armor or VPN Shroud remains active for a period of time before terminating, while certain materialized weapons end after their primary attack has been used. Leaving Cyberspace ends active Macroprograms and begins their appropriate cooldowns.
 
+Certain hostile programs are also capable of interfering with Macroprogram availability. Wisps can place equipped Macroprograms on cooldown, while Ravens can prematurely terminate active Macroprograms. An active Macroprogram that is forcibly terminated is referred to as being **derezzed**.
+
 ---
 
 # RAM and Macroprograms
 
 Macroprograms draw directly from Cyberdeck RAM. If you do not have enough available RAM, the Macroprogram cannot and will not activate. RAM is consumed when the program successfully begins. Programs with no RAM cost can execute without draining the pool. This means Netrunners need to balance powerful expensive programs against keeping enough RAM available for later actions.
+
+While exploring Cyberspace, be particularly careful around Skunks. Their RAMDrain effect can rapidly deplete your available RAM while simultaneously reducing your ability to regenerate it, leaving you unable to execute Macroprograms until sufficient RAM has been recovered.
