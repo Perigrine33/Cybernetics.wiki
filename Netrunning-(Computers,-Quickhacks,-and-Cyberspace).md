@@ -391,7 +391,256 @@ When a target's ICE successfully blocks an incoming Quickhack, the attack is sto
 
 Within Cyberspace, ICE takes the form of powerful hostile AIs responsible for detecting and eliminating intruders within their respective Server Towers. Each AI has its own methods of defending its Cyberspace, and can interfere with a Netrunner long before they reach the AI's physical location within the dungeon.
 
-Cyberspace also contains dedicated anti-ICE tools such as the **ICEbreaker Macroprogram** for dealing with AI ICE. (WIP)
+Cyberspace also contains dedicated anti-ICE tools such as the **ICEbreaker Macroprogram** for dealing with AI ICE. 
+
+---
+
+# ICE Upgrades
+
+The **ICE Defense Protocol** is a Brain implant that provides protection against incoming Quickhacks. By default, the ICE Defense Protocol has a **75% chance** to intercept an incoming Quickhack, consuming **15 Energy** per interception attempt.
+
+However, Netrunners capable of defeating the AIs protecting Cyberspace dungeons can acquire specialized software capable of altering the behavior of their own ICE Defense Protocol.
+
+These upgrades are known as **ICE Module Installers**.
+
+Each ICE Module Installer contains a portion of the defensive software belonging to the AI from which it was acquired. Installing one of these modules allows a Netrunner to incorporate that software into their own cyberware, providing unique methods of defending against hostile Quickhacks.
+
+Some ICE Modules prioritize interception reliability, while others sacrifice much of their interception chance in exchange for particularly debilitating consequences for the attacking Netrunner.
+
+---
+
+## Acquiring ICE Modules
+
+Each AI has a **25% chance** to drop its corresponding ICE Module Installer upon death. This chance is unaffected by Looting.
+
+| AI | Item | Drop Chance |
+|---|---|---:|
+| **S810** | Red ICE Module Installer | 25% |
+| **WYRM** | Orange ICE Module Installer | 25% |
+| **K1NG** | Yellow ICE Module Installer | 25% |
+| **ZBMB** | Green ICE Module Installer | 25% |
+| **SRPHM** | Blue ICE Module Installer | 25% |
+| **SPDR** | Purple ICE Module Installer | 25% |
+| **WTHR** | Black ICE Module Installer | 25% |
+
+Since an AI's Daemon Anchor can produce additional instances of that AI, it is possible to repeatedly fight the same AI in an attempt to acquire its ICE Module Installer.
+
+Keep this in mind before destroying an AI's Daemon Anchor, as doing so will prevent you from acquiring additional modules from that particular dungeon once the remaining AI has been killed.
+
+If you are searching for a particular ICE Module, the `server-stats` application on a Computer connected to a Server Tower can be used to identify which AI protects that server before jacking in.
+
+---
+
+## Installing ICE Modules
+
+ICE Module Installers are Cyberspace items and must be downloaded while inside Cyberspace.
+
+To install an ICE Module:
+
+1. Install an **ICE Defense Protocol** in your Brain slot.
+2. Enter Cyberspace.
+3. Acquire the desired ICE Module Installer.
+4. Hold the ICE Module Installer in your hand.
+5. Hold **right-click** for approximately 2 seconds until the download completes.
+
+The download will display its progress while the software is copied directly into your installed ICE Defense Protocol.
+
+If you attempt to download an ICE Module without an ICE Defense Protocol installed, you will receive the following message:
+
+> No ICE Defense Protocol Detected
+
+A Microprogram Development Library is not required to download an ICE Module.
+
+Once successfully downloaded, the ICE Module Installer is consumed and the upgrade becomes part of the ICE Defense Protocol itself. The installed module and its effects can be viewed through the implant's tooltip.
+
+An ICE Defense Protocol can only contain **one ICE Module at a time**. Downloading a different ICE Module will permanently overwrite the previously installed module. Attempting to install a module that is already installed will not consume the installer.
+
+Installed ICE Modules remain associated with the individual implant, even when it is surgically removed and subsequently reinstalled.
+
+---
+
+## ICE Module Types
+
+There are currently seven different ICE Modules available.
+
+| ICE Module | Interception Chance | Special Effect |
+|---|---:|---|
+| **Default ICE** | 75% | No additional effects |
+| **RED ICE** | 60% | Successful interceptions increase interception chance to 100% for 3 minutes |
+| **ORANGE ICE** | 60% | Failed interceptions hide you from the attacker's Cyberdeck for 2 minutes |
+| **YELLOW ICE** | 25% | Successful interceptions reduce the attacker's Humanity by 75% for 30 seconds |
+| **GREEN ICE** | 50% | Successful interceptions ignite the attacker and return their Quickhack to them |
+| **BLUE ICE** | 50% | Failed interceptions highlight the attacker for 90 seconds |
+| **PURPLE ICE** | 15% | Failed interceptions double the attacker's RAM cost and inflict Slowness for 30 seconds |
+| **BLACK ICE** | 80% | Successful interceptions inflict Synapse Burnout on the attacker for 3 minutes |
+
+Each module replaces the original 75% interception chance of the ICE Defense Protocol with its own interception chance. These percentages are **not additive**.
+
+All ICE Modules retain the original Energy requirement of the ICE Defense Protocol.
+
+An ICE Module can have one of two conditions for activating its special effect:
+
+**Successful Interception**  
+The incoming Quickhack is blocked before its program executes, and the ICE Module's additional effect is activated.
+
+**Failed Interception**  
+The incoming Quickhack is allowed to execute, but the ICE Module's additional effect is activated in response to the failed interception.
+
+An ICE Defense Protocol that lacks sufficient Energy to attempt an interception, or has been temporarily disabled, cannot activate either of these effects.
+
+---
+
+## RED ICE — The Learning ICE
+
+**Acquired from:** S810  
+**Interception Chance:** 60%
+
+RED ICE is capable of learning from successfully intercepted Quickhacks and temporarily improving its ability to defend against subsequent attacks.
+
+Upon successfully intercepting an incoming Quickhack, RED ICE increases its interception chance to **100% for 3 minutes**.
+
+During this period, every incoming Quickhack will be intercepted, provided the ICE Defense Protocol has sufficient Energy to continue operating and has not been disabled.
+
+Successfully intercepting additional Quickhacks during this period will not reset the timer. Once the 3 minutes have elapsed, RED ICE returns to its original 60% interception chance until another successful interception occurs.
+
+RED ICE is particularly effective against multiple hostile Netrunners or opponents who rely heavily on repeated Quickhack attacks.
+
+---
+
+## ORANGE ICE — The Hiding ICE
+
+**Acquired from:** WYRM  
+**Interception Chance:** 60%
+
+ORANGE ICE is designed to conceal the user's cyberware from hostile Cyberdecks following a successful intrusion.
+
+Upon failing to intercept an incoming Quickhack, ORANGE ICE renders the user invisible to the attacking Netrunner's Cyberdeck for **2 minutes**.
+
+The original Quickhack will still execute, but the attacker will be unable to target the user with additional Quickhacks for the duration of the effect.
+
+This concealment applies individually to each attacker. Other Netrunners will still be capable of targeting you unless their own Quickhacks trigger ORANGE ICE.
+
+ORANGE ICE does not provide physical invisibility. The attacker can still see you and engage you through conventional means.
+
+---
+
+## YELLOW ICE — The Madness ICE
+
+**Acquired from:** K1NG  
+**Interception Chance:** 25%
+
+YELLOW ICE retaliates against hostile Netrunners by temporarily interfering with their Humanity.
+
+Upon successfully intercepting an incoming Quickhack, YELLOW ICE reduces the attacker's current Humanity by **75% for 30 seconds**.
+
+For example, an attacking Netrunner with 80 Humanity will temporarily be reduced to 20 Humanity.
+
+This can have particularly severe consequences for heavily augmented Netrunners who are already operating with low Humanity, potentially pushing them into Cyberware Rejection or Cyberpsychosis.
+
+Once the effect expires, the temporary Humanity reduction is removed.
+
+---
+
+## GREEN ICE — The Return to Sender ICE
+
+**Acquired from:** ZBMB  
+**Interception Chance:** 50%
+
+GREEN ICE is capable of returning an intercepted Quickhack to the Netrunner who originally executed it.
+
+Upon successfully intercepting an incoming Quickhack, GREEN ICE performs two actions:
+
+- Sets the attacking Netrunner on fire for **20 seconds**.
+- Executes the intercepted Quickhack against its original caster.
+
+For example, a Netrunner attempting to execute:
+
+`Cyberoptics → Reboot → Duration++`
+
+against a target equipped with GREEN ICE may instead find their own Cyberoptics Rebooted for an extended period of time.
+
+The reflected Quickhack retains its original Targets, Functions and Modifiers. Its effectiveness will therefore depend on the cyberware installed within the original attacker.
+
+Reflected Quickhacks cannot be repeatedly reflected between two users equipped with GREEN ICE.
+
+---
+
+## BLUE ICE — The Discovery ICE
+
+**Acquired from:** SRPHM  
+**Interception Chance:** 50%
+
+BLUE ICE is designed to identify hostile Netrunners who successfully penetrate the user's defenses.
+
+Upon failing to intercept an incoming Quickhack, BLUE ICE applies the **Glowing** effect to the attacker for **1 minute and 30 seconds**.
+
+The incoming Quickhack will still execute, but the attacking Netrunner's location will be revealed through a visible outline, even when standing behind solid blocks.
+
+BLUE ICE is particularly useful for identifying concealed Netrunners attempting to attack from a distance.
+
+---
+
+## PURPLE ICE — The Inefficiency ICE
+
+**Acquired from:** SPDR  
+**Interception Chance:** 15%
+
+PURPLE ICE has the lowest interception chance of any available ICE Module. Its primary purpose is to make successfully Quickhacking the user considerably more expensive.
+
+Upon failing to intercept an incoming Quickhack, PURPLE ICE performs two actions:
+
+- Doubles the RAM cost of the incoming Quickhack.
+- Applies **Slowness** to the attacker for **30 seconds**.
+
+If the doubled RAM cost exceeds the amount of RAM available to the attacker, PURPLE ICE will instead drain all of their remaining RAM.
+
+For example:
+
+| Original Quickhack Cost | Available RAM Before Casting | Total RAM Consumed | Remaining RAM |
+|---|---:|---:|---:|
+| 4 RAM | 20 RAM | 8 RAM | 12 RAM |
+| 7 RAM | 20 RAM | 14 RAM | 6 RAM |
+| 12 RAM | 20 RAM | 20 RAM | 0 RAM |
+| 18 RAM | 20 RAM | 20 RAM | 0 RAM |
+
+The original Quickhack will still execute, even if the additional RAM cost completely depletes the attacker's Cyberdeck.
+
+PURPLE ICE is particularly effective against Netrunners who rely on expensive, heavily modified Quickhacks.
+
+---
+
+## BLACK ICE — The Lethal ICE
+
+**Acquired from:** WTHR  
+**Interception Chance:** 80%
+
+BLACK ICE is the most aggressive form of ICE available to Netrunners and has the highest base interception chance of any ICE Module.
+
+Upon successfully intercepting an incoming Quickhack, BLACK ICE immediately inflicts **Synapse Burnout** on the attacking Netrunner for **3 minutes**.
+
+Synapse Burnout has several consequences for an attacking Netrunner:
+
+- Immediately depletes all available Cyberdeck RAM.
+- Prevents RAM regeneration for the duration of the effect.
+- Prevents the execution of Quickhacks.
+- Prevents the attacker from jacking into Cyberspace.
+- Severely reduces movement speed, attack speed and mining speed.
+
+A Netrunner whose Quickhack is intercepted by BLACK ICE can therefore find themselves almost completely defenseless against further attacks.
+
+BLACK ICE is exclusively acquired from **WTHR**, the AI responsible for protecting the most dangerous Cyberspace dungeons.
+
+---
+
+## ICE Upgrades and ICE Detection
+
+ICE Modules installed within an ICE Defense Protocol are personal defensive upgrades intended to protect the user against incoming Quickhacks.
+
+Installing an ICE Module does not grant immunity to the corresponding AI, reduce ICE Detection or prevent the AI's detection-based attacks within Cyberspace.
+
+For example, a Netrunner equipped with BLACK ICE will still be vulnerable to WTHR's sweeping lasers upon reaching 100% ICE Detection within a dungeon protected by BLACK ICE.
+
+Similarly, disabling a Server Tower's ICE will have no effect on any ICE Modules previously acquired from that server and installed within a Netrunner's cyberware.
 
 ---
 
