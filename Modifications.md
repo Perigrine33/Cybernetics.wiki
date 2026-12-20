@@ -93,20 +93,20 @@ Select an implant below to jump to its full description.
 
 ## BRAIN IMPLANTS
 
-* [Cerebral Processing Unit](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#cerebral-processing-unit)
-* [Eye of Defender](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#eye-of-defender)
-* [Needlecaster](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#needlecaster)
-* [Cortical Stack](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#cortical-stack)
-* [Enderjammer](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#enderjammer)
-* [Threat Matrix](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#threat-matrix)
-* [Neural Contextualizer](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#neural-contextualizer)
-* [Cyberdeck](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#cyberdeck)
-* [Coaxial Port](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#coaxial_port)
-* [I.D.E.M.](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#idem)
-* [Chipware Slots](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#chipware-slots)
-* [Neural Processor](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#neural-processor)
-* [ICE Defense Protocol](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#ice-defense-protocol)
-* [SpellJammer](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#spelljammer)
+* [Cerebral Processing Unit](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#cerebral-processing-unit)
+* [Eye of Defender](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#eye-of-defender)
+* [Needlecaster](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#needlecaster)
+* [Cortical Stack](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#cortical-stack)
+* [Enderjammer](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#enderjammer)
+* [Threat Matrix](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#threat-matrix)
+* [Neural Contextualizer](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#neural-contextualizer)
+* [Cyberdeck](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#cyberdeck)
+* [Coaxial Port](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#coaxial-port)
+* [I.D.E.M.](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#idem)
+* [Chipware Slots](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#chipware-slots)
+* [Neural Processor](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#neural-processor)
+* [ICE Defense Protocol](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#ice-defense-protocol)
+* [SpellJammer](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#spelljammer)
 
 ## HEART IMPLANTS
 
