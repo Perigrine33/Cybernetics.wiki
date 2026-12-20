@@ -727,7 +727,7 @@ The implant doubles experience intake, improves attack speed, and allows the use
 
 Protects the user's cyberware network from hostile Quickhacks.
 
-When an incoming Quickhack is detected, ICE provides a 75% chance to interrupt and negate the transmission.
+When an incoming Quickhack is detected, ICE provides a chance to interrupt and negate the transmission. This can be modified with ICE Module Installers, found and used in Cyberspace. 
 
 ## SPELLJAMMER
 
