@@ -27,69 +27,72 @@ Select an implant below to jump to its full description.
 
 ## BASE CYBERWARE
 
-* [Right Cyberarm](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#right-cyberarm)
-* [Left Cyberarm](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#left-cyberarm)
-* [Right Cyberleg](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#right-cyberleg)
-* [Left Cyberleg](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#left-cyberleg)
-* [Linear Frame](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#linear-frame)
-* [Cybereyes](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#cybereyes)
+* [Right Cyberarm](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#right-cyberarm)
+* [Left Cyberarm](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#left-cyberarm)
+* [Right Cyberleg](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#right-cyberleg)
+* [Left Cyberleg](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#left-cyberleg)
+* [Linear Frame](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#linear-frame)
+* [Cybereyes](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#cybereyes)
 
 ## EYE IMPLANTS
 
-* [HUDlens](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#hudlens)
-* [Monovision Optics](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#monovision-optics)
-* [Multioptics Var.1](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#multioptics-variants-14)
-* [Multioptics Var.2](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#multioptics-variants-14)
-* [Multioptics Var.3](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#multioptics-variants-14)
-* [Multioptics Var.4](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#multioptics-variants-14)
-* [Navigation Module](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#navigation-module)
-* [HUDJack Module](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#hudjack-module)
-* [Low Light Module](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#low-light-module)
-* [Targeting Module](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#targeting-module)
-* [Watervision Module](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#watervision-module)
-* [Optic Zoom Module](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#optic-zoom-module)
-* [Trajectory Calculator Module](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#trajectory-calculator-module)
-* [Biomonitor](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#biomonitor)
+* [HUDlens](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#hudlens)
+* [Monovision Optics](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#monovision-optics)
+* [Multioptics Var.1](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#multioptics-variants-14)
+* [Multioptics Var.2](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#multioptics-variants-14)
+* [Multioptics Var.3](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#multioptics-variants-14)
+* [Multioptics Var.4](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#multioptics-variants-14)
+* [Navigation Module](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#navigation-module)
+* [HUDJack Module](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#hudjack-module)
+* [Low Light Module](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#low-light-module)
+* [Targeting Module](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#targeting-module)
+* [Watervision Module](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#watervision-module)
+* [Optic Zoom Module](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#optic-zoom-module)
+* [Trajectory Calculator Module](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#trajectory-calculator-module)
+* [Biomonitor](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#biomonitor)
 
 ## ARM IMPLANTS
 
-* [Arm Cannon](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#arm-cannon)
-* [Electric Arc Cannon](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#electric-arc-cannon)
-* [Quickdraw Flywheel](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#quickdraw-flywheel)
-* [Retractable Claws](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#retractable-claws)
-* [Fine Manipulators](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#fine-manipulators)
-* [Drillfist](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#drillfist)
-* [Firestarter](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#firestarter)
-* [Pneumatic Wrist](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#pneumatic-wrist)
-* [Reinforced Knuckles](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#reinforced-knuckles)
-* [Ripper Claw](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#ripper-claw)
-* [Iron Mantis Blade](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#mantis-blades)
-* [Copper Mantis Blade](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#mantis-blades)
-* [Gold Mantis Blade](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#mantis-blades)
-* [Titanium Mantis Blade](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#mantis-blades)
-* [Diamond Mantis Blade](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#mantis-blades)
-* [Netherite Mantis Blade](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#mantis-blades)
+* [Arm Cannon](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#arm-cannon)
+* [Electric Arc Cannon](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#electric-arc-cannon)
+* [Quickdraw Flywheel](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#quickdraw-flywheel)
+* [Retractable Claws](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#retractable-claws)
+* [Fine Manipulators](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#fine-manipulators)
+* [Drillfist](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#drillfist)
+* [Firestarter](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#firestarter)
+* [Pneumatic Wrist](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#pneumatic-wrist)
+* [Reinforced Knuckles](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#reinforced-knuckles)
+* [Heavy Knuckles](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#heavy-knuckles)
+* [Ripper Claw](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#ripper-claw)
+* [Internal Link](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#internal-link)
+* [Iron Mantis Blade](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#mantis-blades)
+* [Copper Mantis Blade](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#mantis-blades)
+* [Gold Mantis Blade](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#mantis-blades)
+* [Titanium Mantis Blade](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#mantis-blades)
+* [Diamond Mantis Blade](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#mantis-blades)
+* [Netherite Mantis Blade](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#mantis-blades)
 
 ## LEG IMPLANTS
 
-* [Metal Detector](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#metal-detector)
-* [Ankle Bracers](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#ankle-bracers)
-* [Pneumatic Calves](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#pneumatic-calves)
-* [Calf Propellers](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#calf-propellers)
-* [Implanted Spurs](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#implanted-spurs)
-* [Ocelot Paws](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#ocelot-paws)
+* [Metal Detector](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#metal-detector)
+* [Ankle Bracers](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#ankle-bracers)
+* [Pneumatic Calves](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#pneumatic-calves)
+* [Calf Propellers](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#calf-propellers)
+* [Implanted Spurs](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#implanted-spurs)
+* [Ocelot Paws](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#ocelot-paws)
 
 ## BONE IMPLANTS
 
-* [Marrow Battery](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#marrow-battery)
-* [Citrate Enhancement](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#citrate-enhancement)
-* [Bonelacing](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#bonelacing)
-* [High Voltaic Capacitor Frame](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#high-voltaic-capacitor-frame)
-* [Deployable Elytra](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#deployable-elytra)
-* [Piezoelectric Energy Generator](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#piezoelectric-energy-generator)
-* [Spinal Injector](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#spinal-injector)
-* [Sandevistan](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sandevistan)
-* [Titanium Skull](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#titanium-skull)
+* [Marrow Battery](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#marrow-battery)
+* [Citrate Enhancement](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#citrate-enhancement)
+* [Bonelacing](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#bonelacing)
+* [High Voltaic Capacitor Frame](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#high-voltaic-capacitor-frame)
+* [Telescopic Spine](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#telescopic-spine)
+* [Deployable Elytra](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#deployable-elytra)
+* [Piezoelectric Energy Generator](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#piezoelectric-energy-generator)
+* [Spinal Injector](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#spinal-injector)
+* [Sandevistan](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sandevistan)
+* [Titanium Skull](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#titanium-skull)
 
 ## BRAIN IMPLANTS
 
@@ -101,104 +104,110 @@ Select an implant below to jump to its full description.
 * [Threat Matrix](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#threat-matrix)
 * [Neural Contextualizer](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#neural-contextualizer)
 * [Cyberdeck](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#cyberdeck)
+* [RAMdeck](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#ramdeck)
 * [Coaxial Port](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#coaxial-port)
+* [Internal Link](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#internal-link)
 * [I.D.E.M.](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#idem)
 * [Chipware Slots](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#chipware-slots)
 * [Neural Processor](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#neural-processor)
+* [Kerenzikov](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#kerenzikov)
+* [Berserk](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#berserk)
 * [ICE Defense Protocol](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#ice-defense-protocol)
 * [SpellJammer](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#spelljammer)
 
 ## HEART IMPLANTS
 
-* [Mechanical Heart](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#mechanical-heart)
-* [Cardiovascular Coupler](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#cardiovascular-coupler)
-* [Creeperheart](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#creeperheart)
-* [Internal Defibrillator](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#internal-defibrillator)
-* [Stem Cell Synthesizer](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#stem-cell-synthesizer)
-* [Platelet Dispatcher](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#platelet-dispatcher)
-* [The Arcane Anomaly](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#the-arcane-anomaly)
+* [Mechanical Heart](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#mechanical-heart)
+* [Cardiovascular Coupler](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#cardiovascular-coupler)
+* [Creeperheart](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#creeperheart)
+* [Internal Defibrillator](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#internal-defibrillator)
+* [Stem Cell Synthesizer](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#stem-cell-synthesizer)
+* [Platelet Dispatcher](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#platelet-dispatcher)
+* [The Arcane Anomaly](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#the-arcane-anomaly)
 
 ## LUNG IMPLANTS
 
-* [Hyperoxygenation Boost](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#hyperoxygenation-boost)
-* [Internal Oxygen Tank](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#internal-oxygen-tank)
-* [SynthLungs](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#synthlungs)
-* [Vampyres](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#vampyres)
+* [Hyperoxygenation Boost](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#hyperoxygenation-boost)
+* [Internal Oxygen Tank](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#internal-oxygen-tank)
+* [SynthLungs](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#synthlungs)
+* [Vampyres](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#vampyres)
 
 ## INTERNAL ORGAN IMPLANTS
 
-* [Adrenal Pump](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#adrenal-pump)
-* [Internal Battery](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#internal-battery)
-* [Diamond Waferstack](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#diamond-waferstack)
-* [Dualistic Converter](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#dualistic-converter)
-* [Liver Filter](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#liver-filter)
-* [Magic Catalyst](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#magic-catalyst)
-* [Metabolic Converter](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#metabolic-converter)
-* [Dense Battery](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#dense-battery)
-* [Heat Engine](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#heat-engine)
-* [Mana Capacitor](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#mana-capacitor)
-* [Oregrinder](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#oregrinder)
+* [Adrenal Pump](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#adrenal-pump)
+* [Internal Battery](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#internal-battery)
+* [Diamond Waferstack](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#diamond-waferstack)
+* [Dualistic Converter](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#dualistic-converter)
+* [Liver Filter](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#liver-filter)
+* [Magic Catalyst](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#magic-catalyst)
+* [Metabolic Converter](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#metabolic-converter)
+* [Dense Battery](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#dense-battery)
+* [Creative Battery](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#creative-battery)
+* [Heat Engine](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#heat-engine)
+* [Mana Capacitor](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#mana-capacitor)
+* [Oregrinder](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#oregrinder)
 
 ## SKIN IMPLANTS
 
-* [Arterial Turbine](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#arterial-turbine)
-* [Synthetic Chromatophores](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#synthetic-chromatophores)
-* [SynthSkin](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#synthskin)
-* [Immunosuppressor](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#immunosuppressor)
-* [Interchangeable Faceplate](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#interchangeable-faceplate)
-* [Isothermal Plating](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#isothermal-plating)
-* [SolarSkin](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#solarskin)
-* [Subdermal Armor](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#subdermal-armor)
-* [Subdermal Spikes](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#subdermal-spikes)
-* [Synthetic Setules](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#synthetic-setules)
-* [Enhanced Sweat Glands](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#enhanced-sweat-glands)
-* [UltraViolent Flashbang](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#ultraviolent-flashbang)
-* [Metal Plating](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#metal-plating)
-* [EMP Threading](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#emp-threading)
-* [Mana Assimilator](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#mana-assimilator)
+* [Arterial Turbine](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#arterial-turbine)
+* [Synthetic Chromatophores](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#synthetic-chromatophores)
+* [SynthSkin](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#synthskin)
+* [Immunosuppressor](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#immunosuppressor)
+* [Interchangeable Faceplate](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#interchangeable-faceplate)
+* [Isothermal Plating](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#isothermal-plating)
+* [SolarSkin](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#solarskin)
+* [Subdermal Armor](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#subdermal-armor)
+* [Subdermal Spikes](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#subdermal-spikes)
+* [Synthetic Setules](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#synthetic-setules)
+* [Enhanced Sweat Glands](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#enhanced-sweat-glands)
+* [UltraViolent Flashbang](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#ultraviolent-flashbang)
+* [Metal Plating](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#metal-plating)
+* [EMP Threading](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#emp-threading)
+* [Mana Assimilator](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#mana-assimilator)
 
 ## MUSCLE IMPLANTS
 
-* [Myomer Muscle](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#myomer-muscle)
-* [Wired Reflexes](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#wired-reflexes)
-* [Ballistic Gel](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#ballistic-gel)
+* [Myomer Muscle](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#myomer-muscle)
+* [Reinforced Tendons](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#reinforced-tendons)
+* [Wired Reflexes](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#wired-reflexes)
+* [Ballistic Gel](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#ballistic-gel)
 
 ---
 
 # WETWARE LIST
 
-* [Guardian Eye](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#guardian-eye)
-* [Spider Eyes](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#spider-eyes)
-* [Warden Antlers](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#warden-antlers)
-* [Webshooting Left Arm](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#webshooting-left-arm)
-* [Webshooting Right Arm](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#webshooting-right-arm)
-* [Blastema Infused Skeleton](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#blastema-infused-skeleton)
-* [Sculk Heart](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculk-heart)
-* [Dragon Lungs](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#dragon-lungs)
-* [Waterbreathing Lungs](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#waterbreathing-lungs)
-* [Sculk Lungs](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculk-lungs)
-* [Aerostatic Gyrobladder](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#aerostatic-gyrobladder)
-* [Tactical Ink Sac](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#tactical-ink-sac)
-* [Grassfed Stomach](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#grassfed-stomach)
-* [Webshooting Intestines](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#webshooting-intestines)
-* [Polar Bear Fat](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#polar-bear-fat)
-* [Polar Bear Fur](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#polar-bear-fur)
-* [Ender Dragon Skin](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#ender-dragon-skin)
-* [Ravager Tendons](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#ravager-tendons)
-* [Gooey Musculature](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#gooey-musculature)
-* [Electrocyte Tissue](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#electrocyte-tissue)
-* [Sculk Brain](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculked-body-conversion)
-* [Sculk Liver](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculked-body-conversion)
-* [Sculk Intestines](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculked-body-conversion)
-* [Sculk Muscle](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculked-body-conversion)
-* [Sculk Skin](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculked-body-conversion)
-* [Sculk Right Arm](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculked-body-conversion)
-* [Sculk Left Arm](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculked-body-conversion)
-* [Sculk Right Leg](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculked-body-conversion)
-* [Sculk Left Leg](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculked-body-conversion)
-* [Sculk Heart](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculk-heart)
-* [Sculk Lungs](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#sculk-lungs)
-* [Warden Antlers](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#warden-antlers)
+* [Guardian Eye](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#guardian-eye)
+* [Spider Eyes](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#spider-eyes)
+* [Warden Antlers](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#warden-antlers)
+* [Webshooting Left Arm](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#webshooting-left-arm)
+* [Webshooting Right Arm](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#webshooting-right-arm)
+* [Blastema Infused Skeleton](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#blastema-infused-skeleton)
+* [Sculk Heart](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculk-heart)
+* [Dragon Lungs](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#dragon-lungs)
+* [Waterbreathing Lungs](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#waterbreathing-lungs)
+* [Sculk Lungs](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculk-lungs)
+* [Aerostatic Gyrobladder](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#aerostatic-gyrobladder)
+* [Tactical Ink Sac](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#tactical-ink-sac)
+* [Grassfed Stomach](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#grassfed-stomach)
+* [Webshooting Intestines](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#webshooting-intestines)
+* [Polar Bear Fat](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#polar-bear-fat)
+* [Polar Bear Fur](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#polar-bear-fur)
+* [Ender Dragon Skin](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#ender-dragon-skin)
+* [Ravager Tendons](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#ravager-tendons)
+* [Gooey Musculature](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#gooey-musculature)
+* [Electrocyte Tissue](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#electrocyte-tissue)
+* [Sculk Brain](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculked-body-conversion)
+* [Sculk Liver](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculked-body-conversion)
+* [Sculk Intestines](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculked-body-conversion)
+* [Sculk Muscle](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculked-body-conversion)
+* [Sculk Skin](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculked-body-conversion)
+* [Sculk Right Arm](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculked-body-conversion)
+* [Sculk Left Arm](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculked-body-conversion)
+* [Sculk Right Leg](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculked-body-conversion)
+* [Sculk Left Leg](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculked-body-conversion)
+* [Sculk Heart](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculk-heart)
+* [Sculk Lungs](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#sculk-lungs)
+* [Warden Antlers](https://github.com/Perigrine33/Cybernetics/wiki/Modifications#warden-antlers)
 
 ---
 
@@ -453,6 +462,16 @@ The user can break stone-level materials without carrying a pickaxe. It also sup
 
 **Requires:** Cyberarm.
 
+## HEAVY KNUCKLES
+
+Increases unarmed damage at the cost of attack speed.
+
+With an empty main hand, the user can perform a smash attack by striking a target after falling more than 1.5 blocks. The farther the user falls, the more damage the smash deals. The impact also knocks back nearby creatures.
+
+Installing Heavy Knuckles in both arms increases the damage of the smash attack.
+
+**Requires:** Cyberarm.
+
 ## RIPPER CLAW
 
 Installs precision surgical tools into the Cyberarm.
@@ -462,6 +481,14 @@ When the user performs manual surgery on another player, the Ripper Claw widens 
 The Kildare Full Body Conversion provides a larger surgical benefit, but also requires a Ripper Claw as part of its set.
 
 **Requires:** Cyberarm.
+
+## INTERNAL LINK
+
+Allows the user to interact with devices that normally require a Link Cable without holding one in either hand.
+
+The Internal Link can be installed in either arm or in the Brain slot. Jacking into Cyberspace still requires a Cyberdeck and a Coaxial Port.
+
+It is one of the required implants for the Wiseman Full Body Conversion.
 
 ## MANTIS BLADES
 
@@ -578,6 +605,14 @@ Because it replaces the skeleton, it cannot be installed alongside a Linear Fram
 
 **Replaces:** Skeleton.
 
+## TELESCOPIC SPINE
+
+Replaces the user's skeleton with a mechanical frame that can contract to half the user's normal size.
+
+The user can toggle the Telescopic Spine through the radial menu to fit through smaller openings. It consumes 10 energy per tick while active. Disabling the implant or losing power restores the user's normal size.
+
+**Replaces:** Skeleton.
+
 ## DEPLOYABLE ELYTRA
 
 Integrates an Elytra directly into the user's back and spine.
@@ -691,6 +726,15 @@ The Cyberdeck can store up to four Quickhack programs. The user can select an in
 
 **Requires:** Biological Brain or Cerebral Processing Unit.
 
+## RAMDECK
+
+Expands the Cyberdeck's RAM capacity and improves RAM regeneration.
+
+Each RAMdeck adds 4 RAM to the user's maximum and increases the amount of RAM recovered every five seconds. Installing three RAMdecks provides a total of 12 additional RAM.
+
+**Requires:** Cyberdeck.
+**Maximum:** Three.
+
 ## COAXIAL PORT
 
 Allows the user to jack in and out of Cyberspace. 
@@ -722,6 +766,28 @@ Enhances cognition and motor processing.
 The implant doubles experience intake, improves attack speed, and allows the user to interface with supported exosuit systems.
 
 **Requires:** Biological Brain.
+
+## KERENZIKOV
+
+Enhances the user's reflexes, granting a 20% chance to dodge an incoming attack.
+
+A successful dodge moves the user to the side and prevents the damage. The implant cannot dodge environmental hazards such as fire or falling.
+
+Kerenzikov reduces maximum RAM by 4 and increases RAM regeneration by 5 every five seconds.
+
+**Requires:** Biological Brain, Sculk Brain or Cerebral Processing Unit.
+**Incompatible with:** Berserk and Sandevistan.
+
+## BERSERK
+
+Automatically activates when the user's health reaches 10% of their maximum or when an incoming hit would bring them to or below that threshold.
+
+Berserk prevents the triggering hit and grants invulnerability, Strength II and Speed II for 30 seconds. Once the effect ends, the implant enters a four-minute cooldown.
+
+Berserk reduces maximum RAM by 5 and increases RAM regeneration by 1 every five seconds.
+
+**Requires:** Biological Brain, Sculk Brain or Cerebral Processing Unit.
+**Incompatible with:** Kerenzikov and Sandevistan.
 
 ## ICE DEFENSE PROTOCOL
 
@@ -903,6 +969,14 @@ Stores a large amount of energy.
 
 Unlike smaller internal storage implants, the Dense Battery is primarily recharged through a Charging Block and is designed for high-capacity powered loadouts.
 
+## CREATIVE BATTERY
+
+A high-capacity power source available in Creative mode.
+
+Each Creative Battery stores 1,200,000 energy and generates 5,000,000 energy per tick.
+
+**Maximum:** Three.
+
 ## HEAT ENGINE
 
 An internal furnace and generator.
@@ -1055,6 +1129,14 @@ Replaces biological muscle with powerful synthetic fibers.
 Myomer Muscle increases the user's movement speed and physical strength. It is a basic component of most Full Body Conversions.
 
 **Replaces:** Muscle.
+
+## REINFORCED TENDONS
+
+Reinforces the user's synthetic muscle fibers to reduce incoming damage.
+
+The implant reduces non-critical damage by 10%. Critical hits still deal their full damage.
+
+**Requires:** Myomer Muscle.
 
 ## WIRED REFLEXES
 
