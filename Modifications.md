@@ -101,6 +101,7 @@ Select an implant below to jump to its full description.
 * [Threat Matrix](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#threat-matrix)
 * [Neural Contextualizer](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#neural-contextualizer)
 * [Cyberdeck](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#cyberdeck)
+* [Coaxial Port](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#coaxial_port)
 * [I.D.E.M.](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#idem)
 * [Chipware Slots](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#chipware-slots)
 * [Neural Processor](https://github.com/Perigrine33/Create-Cybernetics/wiki/Modifications#neural-processor)
@@ -686,9 +687,15 @@ This reduces manual inventory switching while mining or performing other tool-de
 
 Installs a quickhack execution platform in the user's brain.
 
-The Cyberdeck can store up to four Quickhack programs. The user can select an installed program and transmit it to compatible cybernetic targets.
+The Cyberdeck can store up to four Quickhack programs. The user can select an installed program and transmit it to compatible cybernetic targets. After transmission, the Cyberdeck enters a cooldown period.
 
-Quickhacks have individual success rates, affected systems, and effects. After transmission, the Cyberdeck enters a cooldown period.
+**Requires:** Biological Brain or Cerebral Processing Unit.
+
+## COAXIAL PORT
+
+Allows the user to jack in and out of Cyberspace. 
+
+The Coaxial Port features a port for a Link Cable, which can be plugged into Server Towers to transmit raw data between the brain and the Server Tower. The Coaxial Port acts as a neural encoding system, taking the raw data from the Server Tower, and encoding it in a way that the brain can read. It is meant to act as a filter. 
 
 **Requires:** Biological Brain or Cerebral Processing Unit.
 
